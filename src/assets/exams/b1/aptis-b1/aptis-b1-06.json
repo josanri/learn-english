@@ -19,77 +19,77 @@
           "type": "multiple-choice-cloze",
           "title": "Sentence comprehension: Folk night note",
           "instructions": "Read the short email from a friend. Choose the best word for each gap (1-5).",
-          "passage": "Hi Leo,\n\nI wanted to tell you about the acoustic folk evening I went to at the harbour café last Friday. Even though the venue was quite small, the sound quality [1] out to be much clearer than I had expected. The lead guitarist [2] us not to talk near the stage because the microphones pick up every whisper. Halfway through the set, she invited a local fiddle player to join in, [3] made the whole room feel like a traditional festival. Afterwards, I bought one of their vinyl records, [4] the fact that I still need to repair my old turntable at home. You should definitely come [5] with me next month if they announce another date!\n\nBest,\nAstrid",
+          "passage": "Hi Leo,\n\nI wanted to tell you about the folk music evening at the harbour café last Friday. The room was very [1], so I sat only two metres from the singer! Her voice was beautiful, and the guitar player was really [2]. His fingers moved so fast! In the middle of the concert, the lights went off for a few minutes, but nobody [3]. We just sang together in the dark. At the end, everyone [4] for a long time. I bought one of their records, so you can [5] to it when you visit. They are playing again next month. Do you want to come?\n\nBest,\nAstrid",
           "questions": [
             {
               "id": "r1-1",
               "prompt": "Gap 1",
               "options": [
-                "proved",
-                "worked",
-                "turned"
+                "small",
+                "cold",
+                "empty"
               ],
-              "answer": 2,
+              "answer": 0,
               "tags": [
-                "phrasal-verbs"
+                "word-choice"
               ],
-              "explanation": "'Turned out to be' is the phrasal verb meaning happened or proved to be in the end; 'worked out' and 'proved' do not take 'out to be' here."
+              "explanation": "Astrid sat only two metres from the singer, which shows the room was 'small'; a cold or empty room does not explain this."
             },
             {
               "id": "r1-2",
               "prompt": "Gap 2",
               "options": [
-                "reminded",
-                "suggested",
-                "explained"
+                "nervous",
+                "good",
+                "late"
               ],
-              "answer": 0,
+              "answer": 1,
               "tags": [
-                "verb-patterns"
+                "word-choice"
               ],
-              "explanation": "'Reminded us not to talk' fits the pattern verb + object + not to + infinitive; 'suggested' and 'explained' cannot take 'us not to talk'."
+              "explanation": "His fingers moved so fast, so Astrid thinks he was really 'good'; nothing shows he was nervous or late."
             },
             {
               "id": "r1-3",
               "prompt": "Gap 3",
               "options": [
-                "what",
-                "which",
-                "that"
+                "worried",
+                "listened",
+                "arrived"
               ],
-              "answer": 1,
+              "answer": 0,
               "tags": [
-                "relative-clauses"
+                "word-choice"
               ],
-              "explanation": "'Which' introduces a non-defining relative clause after a comma referring to the whole previous clause."
+              "explanation": "The lights went off but people sang in the dark, so nobody 'worried'; 'listened' and 'arrived' do not fit the situation."
             },
             {
               "id": "r1-4",
               "prompt": "Gap 4",
               "options": [
-                "although",
-                "despite",
-                "however"
+                "clapped",
+                "slept",
+                "paid"
               ],
-              "answer": 1,
+              "answer": 0,
               "tags": [
-                "linking-words"
+                "word-choice"
               ],
-              "explanation": "'Despite the fact that' is a preposition phrase followed by a noun phrase ('the fact that'); 'although' and 'however' cannot precede 'the fact that' directly."
+              "explanation": "At the end of a good concert the audience 'clapped' for a long time; sleeping or paying does not fit."
             },
             {
               "id": "r1-5",
               "prompt": "Gap 5",
               "options": [
-                "around",
-                "across",
-                "along"
+                "watch",
+                "listen",
+                "hear"
               ],
-              "answer": 2,
+              "answer": 1,
               "tags": [
-                "phrasal-verbs"
+                "collocations"
               ],
-              "explanation": "'Come along with me' means to accompany someone to an event; 'across' and 'around' do not fit this invitation."
+              "explanation": "We say 'listen to' a record; 'watch' is for things you see, and 'hear' is not followed by 'to'."
             }
           ]
         },
@@ -101,8 +101,8 @@
           "instructions": "The first sentence of the text is in the right place. Put the five sentences (A-E) into the correct order (gaps 1-5) to make a clear story.",
           "passage": "When I brought home my grandfather's old turntable from the attic, I had no idea how to make it work properly. [1] [2] [3] [4] [5]",
           "sentences": [
-            "Once those cables were secure, I placed a classic folk album onto the rubber mat and gently lowered the needle onto the outer edge.",
-            "First, I wiped the dust off the wooden base and checked that the thin rubber belt underneath the platter was still in one piece.",
+            "When the cables were safe, I put a classic folk album on the record player. Then I gently lowered the needle onto the edge.",
+            "First, I cleaned the dust off the wooden base. Then I checked that the thin rubber belt underneath was still in one piece.",
             "At first only a soft crackle came from the speakers, but a moment later a warm acoustic guitar filled the entire living room.",
             "Next, I connected the player to a small amplifier using two colour-coded cables so the sound would reach the speakers.",
             "Listening to that first song without touching a phone screen made me realise why my grandfather had kept his records for fifty years."
@@ -111,7 +111,7 @@
             {
               "id": "r2-1",
               "answer": "B",
-              "explanation": "'First, I wiped the dust off the wooden base...' begins the practical setup steps right after bringing the turntable down from the attic."
+              "explanation": "'First, I cleaned the dust off the wooden base...' begins the practical setup steps right after bringing the turntable down from the attic."
             },
             {
               "id": "r2-2",
@@ -121,7 +121,7 @@
             {
               "id": "r2-3",
               "answer": "A",
-              "explanation": "'Once those cables were secure' refers directly back to the two colour-coded cables in the previous sentence and introduces placing the record."
+              "explanation": "'When the cables were safe' refers directly back to the two colour-coded cables in the previous sentence and introduces placing the record."
             },
             {
               "id": "r2-4",
@@ -145,12 +145,12 @@
             {
               "id": "A",
               "title": "Astrid",
-              "text": "I started buying second-hand vinyl records when I moved into a flat near a weekend street market. For me, the biggest attraction is the large cardboard sleeve with lyrics and photographs printed inside, which you never get with a digital playlist. New releases can be quite expensive, so I rarely pay full price in city-centre shops. Instead, I spend Saturday mornings searching through dusty crates for forgotten folk albums that cost less than a cup of coffee."
+              "text": "I started buying second-hand vinyl records when I moved into a flat near a weekend street market. For me, the best thing is the large cardboard cover with the words of the songs and photos inside. You never get that with a digital playlist. New releases can be quite expensive, so I rarely pay full price in city-centre shops. Instead, I spend Saturday mornings searching through dusty crates for forgotten folk albums that cost less than a cup of coffee."
             },
             {
               "id": "B",
               "title": "Leo",
-              "text": "I stream music on my phone while I am on the bus, because carrying records around is obviously impossible. At home, however, putting a record on the turntable forces me to slow down and listen to an album from the first track to the last without skipping songs. That said, I do wish independent record shops would label their second-hand stock more honestly. Twice I have bought records marked as clean that turned out to have deep scratches."
+              "text": "I stream music on my phone while I am on the bus, because carrying records around is obviously impossible. At home, however, putting a record on makes me slow down. I listen to an album from the first song to the last without skipping any. That said, I do wish independent record shops would label their second-hand stock more honestly. Twice I have bought records marked as clean that turned out to have deep scratches."
             },
             {
               "id": "C",
@@ -160,7 +160,7 @@
             {
               "id": "D",
               "title": "Hamid",
-              "text": "I used to buy dozens of cheap albums online every year, until I realised I barely played half of them. Now I limit myself to one new vinyl record a month, usually bought directly from a band at the end of a live acoustic concert. Paying twenty-five pounds feels steep compared with a streaming subscription, yet I know almost all of that money goes straight to the musicians rather than a big platform."
+              "text": "I used to buy dozens of cheap albums online every year, until I realised I barely played half of them. Now I only buy one new record a month. I usually buy it from a band at the end of a live concert. Paying twenty-five pounds feels like a lot compared with a streaming app. But I know almost all of that money goes straight to the musicians, not to a big company."
             }
           ],
           "people": [
@@ -216,7 +216,7 @@
                 "D"
               ],
               "answer": 0,
-              "explanation": "Astrid says the biggest attraction for her is 'the large cardboard sleeve with lyrics and photographs printed inside'."
+              "explanation": "Astrid says the biggest attraction for her is 'the large cardboard cover with the words of the songs and photos inside'."
             },
             {
               "id": "r3-3",
@@ -293,7 +293,7 @@
             },
             {
               "id": "2",
-              "text": "When recorded sound first entered ordinary homes in the twentieth century, flat black vinyl discs quickly became the standard way to hear music outside a concert hall. Families saved up to buy a single record player for the living room and shared favourite albums after dinner. Pressing sound waves into physical grooves was a clever yet delicate process, and listeners soon learned to hold discs carefully by the edges so fingerprints and dust would not ruin a treasured recording."
+              "text": "Recorded music first arrived in ordinary homes in the twentieth century. Soon, flat black vinyl discs became the normal way to hear music outside a concert hall. Families saved up to buy a single record player for the living room and shared favourite albums after dinner. Making records was clever but delicate work. Listeners soon learned to hold discs carefully by the edges, so that fingerprints and dust would not ruin a favourite recording."
             },
             {
               "id": "3",
@@ -309,11 +309,11 @@
             },
             {
               "id": "6",
-              "text": "This renewed demand has created unexpected delays for independent musicians who want to release their acoustic sessions on vinyl. Only a limited number of pressing plants still operate worldwide, and major pop stars often book months of factory time in advance. As a result, a local folk singer who records a live album in spring might wait until winter before receiving two hundred copies to sell at concerts."
+              "text": "This renewed demand has created unexpected delays for independent musicians who want to release their acoustic sessions on vinyl. Only a limited number of pressing plants still operate worldwide, and major pop stars often book months of factory time in advance. As a result, a local folk singer might record a live album in spring. Then they might wait until winter for two hundred copies to sell at concerts."
             },
             {
               "id": "7",
-              "text": "Looking ahead, engineers and environmentally minded musicians are testing cleaner ways to keep physical music alive. Traditional vinyl is made from oil-based plastic, which requires high heat and energy to mould. Several European factories have begun pressing records from recycled plastics or plant-based materials, while acoustic clubs encourage fans to travel by train and bring reusable cups. These small changes suggest that classic listening habits can adapt to a greener future."
+              "text": "Looking ahead, engineers and environmentally minded musicians are testing cleaner ways to keep physical music alive. Traditional vinyl is made from oil-based plastic, which requires high heat and energy to mould. Several European factories have started making records from recycled plastic or plant materials. Music clubs also ask fans to travel by train and bring their own cups. These small changes suggest that classic listening habits can adapt to a greener future."
             }
           ],
           "headings": [
@@ -712,19 +712,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Are you going to buy that vintage jazz LP, Naomi? The price sticker says eighteen pounds."
+                    "text": "Which record are you buying, Naomi?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I really want it, Leo, though look at the corner — the sleeve is torn. I was hoping for a folk album at twelve pounds, or maybe that live blues record for fifteen."
+                    "text": "The live blues one for fifteen pounds. It's in perfect condition."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Look, the live blues record is in mint condition."
+                    "text": "Not the jazz LP for eighteen pounds?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "You're right, and fifteen pounds is fair. I'll take the blues one."
+                    "text": "The cover is torn. And the folk album for twelve pounds is scratched, so it's the blues one."
                   }
                 ]
               },
@@ -737,7 +737,7 @@
                   "Fifteen pounds"
                 ],
                 "answer": 2,
-                "explanation": "Naomi rejects the eighteen-pound jazz LP because of its torn sleeve and chooses the live blues record for fifteen pounds."
+                "explanation": "Naomi buys the blues record for fifteen pounds; the jazz record has a torn cover and the folk album is scratched."
               }
             },
             {
@@ -796,19 +796,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Jake, our acoustic duo is playing at the bookshop next week, and we need to decide which spare instrument to bring."
+                    "text": "Jake, we're playing at the bookshop next week. Which spare instrument shall we bring?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Well, my banjo has a broken tuning peg, so that's out."
+                    "text": "The fiddle. It sounded wonderful in that wooden room last time."
                   },
                   {
                     "speaker": "s1",
-                    "text": "What about your mandolin? It's light to carry on the train."
+                    "text": "What about your mandolin? It's light to carry."
                   },
                   {
                     "speaker": "s2",
-                    "text": "True, though last time we played there, the fiddle sounded wonderful in that wooden room. Let's pack the fiddle instead."
+                    "text": "It's fine, but the fiddle is better there. And my banjo is broken anyway."
                   }
                 ]
               },
@@ -821,7 +821,7 @@
                   "The mandolin"
                 ],
                 "answer": 1,
-                "explanation": "Jake's banjo has a broken peg and he passes on the mandolin, deciding to pack the fiddle because it sounded great in that room."
+                "explanation": "Jake chooses the fiddle because it sounded good in the bookshop; the banjo is broken."
               }
             },
             {
@@ -880,19 +880,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Eve, have you finished sorting the club's vinyl archive yet?"
+                    "text": "Eve, have you finished sorting the club's records yet?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Almost, Victor! I put all the Scottish folk albums on the top shelf yesterday, and I've just finished labelling the country records in the cardboard boxes."
+                    "text": "Not quite, Victor. The Irish ballad discs are still next to my desk. They need plastic covers."
                   },
                   {
                     "speaker": "s1",
-                    "text": "So what's left for this afternoon?"
+                    "text": "And the others?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Only the Irish ballad discs. They're still stacked by my desk waiting for plastic covers."
+                    "text": "The Scottish folk albums are on the top shelf, and the country records are in labelled boxes."
                   }
                 ]
               },
@@ -905,7 +905,7 @@
                   "The Irish ballad discs"
                 ],
                 "answer": 2,
-                "explanation": "Eve has already shelved the Scottish folk albums and labelled the country records, leaving only the Irish ballad discs for the afternoon."
+                "explanation": "Eve still needs to organise the Irish ballad discs; the Scottish folk albums and the country records are done."
               }
             },
             {
@@ -964,19 +964,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "How was the folk singer at the pier theatre last night, Hamid? Did the microphones crackle again?"
+                    "text": "How was the folk singer at the pier theatre last night, Hamid?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "No, the sound team fixed that completely, and her voice was crystal clear. The lighting was lovely too."
+                    "text": "Good, but she only played for forty minutes. That's far too short for the ticket price."
                   },
                   {
                     "speaker": "s1",
-                    "text": "You don't sound entirely thrilled, though. Was the room cold?"
+                    "text": "Did the microphones crackle again?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Actually, she only played for forty minutes before leaving the stage, which felt far too short for the ticket price."
+                    "text": "No, the sound was clear this time. And the theatre wasn't cold, either."
                   }
                 ]
               },
@@ -989,7 +989,7 @@
                   "The theatre felt too cold"
                 ],
                 "answer": 0,
-                "explanation": "Hamid says the sound and lighting were great, but the singer only played for forty minutes, which felt far too short."
+                "explanation": "Hamid was disappointed because the concert was too short; the microphones were fine and the theatre was not cold."
               }
             },
             {
@@ -1048,19 +1048,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Leila, your turntable needle sounds brand new today. Did you order a replacement online?"
+                    "text": "Leila, your record player sounds brand new. What did you do?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I nearly did, Jake, and my brother even offered to lend me an old spare from his loft. Then I stopped by the repair shop on Bridge Street, and the owner fitted a proper cartridge while I waited."
+                    "text": "The man at the repair shop on Bridge Street fitted a new needle while I waited."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Oh, nice! That must have saved you a lot of hassle."
+                    "text": "Didn't you want to order one online?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "It really did, and he tested the speed for free too."
+                    "text": "I nearly did. My brother offered to lend me a spare from his loft too, but the shop was easier."
                   }
                 ]
               },
@@ -1073,7 +1073,7 @@
                   "She had it fitted at a local shop"
                 ],
                 "answer": 2,
-                "explanation": "Leila nearly ordered online and declined her brother's spare, instead visiting the Bridge Street repair shop where the owner fitted it."
+                "explanation": "Leila had the needle fitted at a local shop; she did not order one online or borrow one from her brother."
               }
             },
             {
@@ -1092,7 +1092,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Here is a quick reminder for everyone coming to tonight's record swap at the library. Please do not park in the staff spaces behind the building or outside the bakery across the street, as both are restricted after six. Free visitor parking is available in the harbour square car park just two minutes away."
+                    "text": "A quick reminder for everyone coming to tonight's record swap at the library. Free parking is available in the harbour square car park, just two minutes away. Please don't park behind the library building or outside the bakery across the street, as both are closed to visitors after six."
                   }
                 ]
               },
@@ -1105,7 +1105,7 @@
                   "In the harbour square car park"
                 ],
                 "answer": 2,
-                "explanation": "Victor warns against parking behind the library or outside the bakery, and directs visitors to the harbour square car park."
+                "explanation": "Visitors should park in the harbour square car park; parking behind the library and outside the bakery is not allowed."
               }
             },
             {
@@ -1132,19 +1132,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Miles, are we still rehearsing our duet at your flat before tonight's open-mic?"
+                    "text": "Miles, where shall we practise our duet before tonight's open-mic?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Actually, my neighbour is working a night shift and needs to sleep this afternoon. Could we use the back room at the music shop instead?"
+                    "text": "What about the park bench near the river? It's warm today, and nobody will mind a quiet guitar."
                   },
                   {
                     "speaker": "s1",
-                    "text": "I called them earlier, and a drum lesson is booked in there until five. What about the quiet park bench near the river?"
+                    "text": "Good idea. Your flat is no good?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Good idea! The weather is mild, and nobody will mind a gentle guitar there."
+                    "text": "No, my neighbour works nights and needs to sleep. And the music shop's back room has a drum lesson until five."
                   }
                 ]
               },
@@ -1157,7 +1157,7 @@
                   "In the music shop back room"
                 ],
                 "answer": 1,
-                "explanation": "Miles's neighbour is sleeping and the music shop room is booked for drums, so they agree to practise on the park bench near the river."
+                "explanation": "They will practise on a park bench near the river; Miles's flat and the music shop are not possible."
               }
             },
             {
@@ -1238,7 +1238,7 @@
             "turns": [
               {
                 "speaker": "spA",
-                "text": "Speaker A: I used to go to huge pop concerts, though I always felt miles away from the stage and watched everything on a giant screen. At our local folk club, there are only thirty chairs, so you can actually see the guitarist's fingers moving on the strings and hear the stories behind every song."
+                "text": "Speaker A: I used to go to huge pop concerts. But I always felt very far from the stage, and I watched everything on a giant screen. At our local folk club, there are only thirty chairs. You can actually see the guitarist's fingers on the strings and hear the stories behind every song."
               },
               {
                 "speaker": "spB",
@@ -1250,7 +1250,7 @@
               },
               {
                 "speaker": "spD",
-                "text": "Speaker D: For me, the best part isn't just listening to the main act — it's what happens during the interval and after the final song. People bring spare chords or album suggestions to share, and I've made three close friends simply by sitting at the same wooden table every Friday."
+                "text": "Speaker D: For me, the best part isn't just listening to the main singer. It's what happens in the break and after the last song. People bring songs and album ideas to share. I've made three close friends just by sitting at the same wooden table every Friday."
               }
             ]
           },
@@ -1325,7 +1325,7 @@
               },
               {
                 "speaker": "woman",
-                "text": "Not really! I actually prefer downloading a couple of folk albums onto my phone beforehand so I don't rely on internet signals on trains. What I really miss with streaming, though, is reading the sleeve notes while an album plays."
+                "text": "Not really! I'm a woman who travels a lot for work. I prefer downloading a few folk albums onto my phone before I go, because the internet on trains is bad. What I really miss with streaming, though, is reading the sleeve notes while an album plays."
               },
               {
                 "speaker": "man",
@@ -1424,7 +1424,7 @@
               },
               {
                 "speaker": "eve",
-                "text": "When my label suggested recording a live album, most people assumed I would book a modern city studio and invite fifty fans to clap between songs. Actually, I chose an old wooden hall by the harbour because the natural echo made my guitar sound warm without any digital effects. I worried beforehand that passing seagulls or a creaking floorboard might spoil the quiet ballads. In the end, those tiny background sounds became my favourite part of the record — they remind listeners that a real evening happened there. What genuinely surprised me, though, was how differently I played in front of a microphone that couldn't be edited later. Instead of rushing through tricky guitar parts like I sometimes do at concerts, I slowed down and stayed calm on every single chorus."
+                "text": "My record company suggested recording a live album. Most people thought I would book a modern city studio and invite fifty fans to clap between songs. Actually, I chose an old wooden hall by the harbour because the natural echo made my guitar sound warm without any digital effects. I worried beforehand that passing seagulls or a creaking floorboard might spoil the quiet ballads. In the end, those tiny background sounds became my favourite part of the record. They remind listeners that a real evening happened there. What genuinely surprised me, though, was how differently I played in front of a microphone that couldn't be edited later. Instead of rushing through tricky guitar parts like I sometimes do at concerts, I slowed down and stayed calm on every single chorus."
               },
               {
                 "speaker": "host",
@@ -1432,7 +1432,7 @@
               },
               {
                 "speaker": "miles",
-                "text": "Customers often picture me sitting behind the counter all day drinking coffee and listening to classic folk records. While I certainly play plenty of great music, half my week is actually spent cleaning dusty boxes of donated vinyl and checking every disc under a bright lamp for tiny scratches. If you miss a single jump on a needle, an unhappy buyer won't come back. People also ask whether online superstores have hurt my business. Oddly enough, the internet helped us survive by letting us post short audio clips of rare records we stock. Even so, my best tip for anyone thinking of opening a music shop is simple: host free Sunday afternoon acoustic sets inside the store. Once neighbours step through the door for a live song, they usually browse the shelves and become regular customers."
+                "text": "Customers often picture me sitting behind the counter all day drinking coffee and listening to classic folk records. I certainly play plenty of great music. But I spend half my week cleaning dusty boxes of old records and checking every disc under a bright lamp for tiny scratches. If you miss a single jump on a needle, an unhappy buyer won't come back. People also ask whether online superstores have hurt my business. Oddly enough, the internet helped us survive by letting us post short audio clips of rare records we stock. Are you thinking of opening a music shop? My best tip is simple. Have free live music inside the shop on Sunday afternoons. Once neighbours step through the door for a live song, they usually browse the shelves and become regular customers."
               }
             ]
           },

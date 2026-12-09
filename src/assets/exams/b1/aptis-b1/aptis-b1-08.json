@@ -19,77 +19,77 @@
           "type": "multiple-choice-cloze",
           "title": "Sentence comprehension: Bike workshop note",
           "instructions": "Read the short email from a friend. Choose the best word for each gap (1-5).",
-          "passage": "Hi Marta,\n\nI finally took my commuter bike to the neighbourhood repair hub yesterday because the back brake was rubbing badly. Although I worried it would cost a fortune, the mechanic only [1] a small fee for a new cable. While I waited, he showed me how to [2] an eye on tyre pressure so I do not get another flat tyre. Next Saturday the hub is running a free roadside repair evening, [3] sounds really useful for daily riders. They also [4] a pump and spare inner tubes for anyone who forgets theirs. Let me know if you feel like coming [5] with me!\n\nBest,\nEthan",
+          "passage": "Hi Marta,\n\nI finally took my bike to the repair shop near the park yesterday. The back brake was making a terrible [1] every time I stopped. I thought the repair would be expensive, but it was really [2]. It only cost eight pounds! The mechanic was very [3] and showed me how to check my tyres. Now my bike feels like new, and I [4] to work in only fifteen minutes this morning. On Saturday the shop has a free class about fixing a flat tyre. I've already [5] a place. Do you want to come with me?\n\nBest,\nEthan",
           "questions": [
             {
               "id": "r1-1",
               "prompt": "Gap 1",
               "options": [
-                "paid",
-                "earned",
-                "charged"
+                "noise",
+                "smell",
+                "colour"
               ],
-              "answer": 2,
+              "answer": 0,
               "tags": [
                 "word-choice"
               ],
-              "explanation": "'Charged a small fee' is used when a shop or mechanic asks a customer to pay an amount; 'paid' and 'earned' do not fit the mechanic's role."
+              "explanation": "A brake that is not working well makes a 'noise' when you stop; it does not make a smell or a colour."
             },
             {
               "id": "r1-2",
               "prompt": "Gap 2",
               "options": [
-                "keep",
-                "hold",
-                "stay"
+                "slow",
+                "cheap",
+                "dirty"
               ],
-              "answer": 0,
+              "answer": 1,
               "tags": [
-                "collocations"
+                "word-choice"
               ],
-              "explanation": "'Keep an eye on' is a fixed collocation meaning to watch or check something regularly."
+              "explanation": "It only cost eight pounds, so the repair was 'cheap'; 'but' shows a contrast with 'expensive'."
             },
             {
               "id": "r1-3",
               "prompt": "Gap 3",
               "options": [
-                "that",
-                "which",
-                "what"
+                "helpful",
+                "busy",
+                "young"
               ],
-              "answer": 1,
+              "answer": 0,
               "tags": [
-                "relative-clauses"
+                "word-choice"
               ],
-              "explanation": "'Which' introduces a non-defining relative clause after a comma, referring back to the free roadside repair evening."
+              "explanation": "The mechanic showed Ethan how to check his tyres, which shows he was 'helpful'; nothing is said about his age or how busy he was."
             },
             {
               "id": "r1-4",
               "prompt": "Gap 4",
               "options": [
-                "leave",
-                "present",
-                "offer"
+                "walked",
+                "rode",
+                "drove"
               ],
-              "answer": 2,
+              "answer": 1,
               "tags": [
                 "word-choice"
               ],
-              "explanation": "'Offer a pump and spare inner tubes' matches the plural subject 'they' and means making equipment available; 'lends' is singular and 'present' does not fit."
+              "explanation": "Ethan's bike feels like new, so he 'rode' it to work; walking or driving does not use the bike."
             },
             {
               "id": "r1-5",
               "prompt": "Gap 5",
               "options": [
-                "along",
-                "across",
-                "around"
+                "booked",
+                "spent",
+                "missed"
               ],
               "answer": 0,
               "tags": [
-                "phrasal-verbs"
+                "word-choice"
               ],
-              "explanation": "'Come along with me' is the phrasal verb meaning to accompany someone to an event."
+              "explanation": "Ethan has 'booked' a place for the class and invites Marta to come; you cannot spend a place, and he has not missed it yet."
             }
           ]
         },
@@ -150,17 +150,17 @@
             {
               "id": "B",
               "title": "Jamal",
-              "text": "People often assume you need an expensive lightweight bicycle for city commuting, yet my heavy second-hand steel bike has survived five rainy winters without a single serious fault. In my view, learning how to oil your own chain and adjust brake pads saves far more money than buying fancy gear. When a minor squeak appears, I fix it on Sunday afternoon with a ten-euro toolkit rather than paying a shop every month."
+              "text": "People often think you need an expensive, light bicycle to ride to work in the city. But my heavy second-hand bike has survived five rainy winters without a single serious problem. In my view, learning how to oil your own chain and adjust brake pads saves far more money than buying fancy gear. When a minor squeak appears, I fix it on Sunday afternoon with a ten-euro toolkit rather than paying a shop every month."
             },
             {
               "id": "C",
               "title": "Oscar",
-              "text": "Using our city's shared electric bikes has completely changed my evenings. Because the hills around my flat are steep, I used to arrive at friends' houses soaked in sweat on a normal bike. Now I can pick up an e-bike outside the station, ride home effortlessly in work clothes, and drop it at the dock near my street. The only downside is that the docks near the park sometimes have no bikes left after six o'clock."
+              "text": "Using our city's shared electric bikes has completely changed my evenings. Because the hills around my flat are steep, I used to arrive at friends' houses soaked in sweat on a normal bike. Now I can get an electric bike outside the station and ride home easily in my work clothes. Then I leave it at the bike stand near my street. The only downside is that the docks near the park sometimes have no bikes left after six o'clock."
             },
             {
               "id": "D",
               "title": "Nina",
-              "text": "As a keen commuter, I love how quickly a bike gets me through morning traffic, and I never waste time hunting for a parking space. However, I think cyclists themselves also need to follow traffic lights and slow down near pedestrians. Whenever a rider speeds through a red light, it makes drivers angry at all of us. Clearer road markings help, of course, but polite behaviour from everyone on the street matters just as much."
+              "text": "I love how quickly a bike gets me through the morning traffic. And I never waste time looking for a parking space. However, I think cyclists themselves also need to follow traffic lights and slow down near pedestrians. Whenever a rider speeds through a red light, it makes drivers angry at all of us. Clearer road markings help, of course, but polite behaviour from everyone on the street matters just as much."
             }
           ],
           "questions": [
@@ -289,31 +289,31 @@
           "paragraphs": [
             {
               "id": "1",
-              "text": "When the first modern-looking bicycles appeared on European streets in the late nineteenth century, they did far more than entertain weekend sports clubs. Fitted with two equal-sized wheels, a chain drive, and air-filled rubber tyres, the new 'safety bicycle' was stable enough for ordinary commuters of all ages. Factory workers could suddenly live several kilometres from noisy workshops, while women gained affordable independence to travel across town without waiting for a carriage or a chaperone."
+              "text": "When the first modern-looking bicycles appeared on European streets in the late nineteenth century, they did far more than entertain weekend sports clubs. The new 'safety bicycle' had two wheels of the same size, a chain and rubber tyres full of air. It was safe enough for ordinary people of all ages. Factory workers could suddenly live several kilometres from noisy workshops. Women could also travel across town cheaply and on their own, without waiting for a horse and carriage."
             },
             {
               "id": "2",
-              "text": "For several decades after the Second World War, however, city planners across many countries focused almost entirely on private cars. Wide streets were rebuilt to move motor traffic faster, tram lines were torn up, and narrow cycling paths disappeared under rows of parked vehicles. Cycling in town came to be seen either as a child's toy or as a risky habit for brave athletes, causing everyday commuter numbers to drop sharply in major capitals."
+              "text": "For several decades after the Second World War, however, city planners across many countries focused almost entirely on private cars. Wide streets were rebuilt so cars could move faster, and tram lines were removed. Narrow cycle paths disappeared under rows of parked cars. People started to see cycling in town as a child's game or as something dangerous for brave sports fans. As a result, the number of people cycling to work fell quickly in big cities."
             },
             {
               "id": "3",
-              "text": "A turning point arrived in the 1970s, when fuel shortages and rising road accidents pushed citizens in several European cities to demand safer streets. Local residents organised weekend street protests, painting temporary cycle lanes and calling for car-free squares around schools. City councils gradually listened, creating connected networks of separated bike paths and safer junctions. Where protected routes were built, families and older riders quickly returned to the saddle."
+              "text": "Things changed in the 1970s. There was not enough petrol, and there were more road accidents. People in several European cities asked for safer streets. Local residents organised weekend street protests, painting temporary cycle lanes and calling for car-free squares around schools. City councils gradually listened, creating connected networks of separated bike paths and safer junctions. Where protected routes were built, families and older riders quickly returned to the saddle."
             },
             {
               "id": "4",
-              "text": "Today's urban bicycles look very different from the heavy single-gear machines of a century ago. Aluminium frames keep weight low when carrying a bike up apartment stairs, while internal hub gears stay clean inside a sealed case even in winter rain. Automatic dynamo lights powered by the front wheel mean commuters never have to worry about flat batteries on dark evenings, and puncture-resistant tyres reduce roadside delays on broken glass."
+              "text": "Today's urban bicycles look very different from the heavy single-gear machines of a century ago. Light frames make it easy to carry a bike up the stairs to a flat. Some gears are inside a closed case, so they stay clean even in winter rain. Some lights are powered by the front wheel, so riders never have to worry about flat batteries on dark evenings. Strong tyres also mean fewer stops to fix holes from broken glass."
             },
             {
               "id": "5",
-              "text": "Keeping a city bike reliable does not require a garage full of specialist tools. Most mechanics agree that three simple weekly habits prevent the majority of expensive repairs. Pumping tyres to the recommended pressure stops pinch flats and makes pedalling feel noticeably lighter. Wiping grit off the chain with an old cloth and adding a drop of oil keeps gears shifting smoothly, while squeezing brake levers before setting off catches worn pads early."
+              "text": "Keeping a city bike reliable does not require a garage full of specialist tools. Most mechanics agree that three simple weekly habits prevent the majority of expensive repairs. Pumping tyres to the recommended pressure stops pinch flats and makes pedalling feel noticeably lighter. Cleaning the chain with an old cloth and adding a drop of oil keeps the gears working smoothly. Testing the brakes before you set off also shows early if they need repairing."
             },
             {
               "id": "6",
-              "text": "Alongside private bikes, public bike-sharing schemes and electric cargo bikes are reshaping how goods and people move through dense neighbourhoods. Commuters can unlock a shared bike near a train station for the final two kilometres to work without worrying about theft overnight. Meanwhile, small bakeries, florists, and courier firms are replacing noisy delivery vans with electric cargo bikes that carry heavy boxes past traffic jams right to the customer's door."
+              "text": "Alongside private bikes, public bike-sharing schemes and electric cargo bikes are reshaping how goods and people move through dense neighbourhoods. Commuters can unlock a shared bike near a train station for the final two kilometres to work without worrying about theft overnight. Meanwhile, small bakeries, flower shops and delivery companies are using electric cargo bikes instead of noisy vans. These bikes carry heavy boxes past traffic jams right to the customer's door."
             },
             {
               "id": "7",
-              "text": "To keep up with this growing demand, many neighbourhoods now host community bike kitchens where volunteers teach riders to repair their own machines. Instead of dropping a broken bike at a busy shop and paying high labour costs, members borrow professional stands, spanners, and wheel-truing tools for a small donation. Learning to replace a snapped cable or straighten a rubbing brake builds practical confidence and keeps older bicycles out of landfill."
+              "text": "To keep up with this growing demand, many neighbourhoods now host community bike kitchens where volunteers teach riders to repair their own machines. Members do not leave their broken bikes at a busy shop and pay a lot for the work. Instead, they borrow professional stands and tools for a small donation. Learning to replace a snapped cable or straighten a rubbing brake builds practical confidence and keeps older bicycles out of landfill."
             }
           ],
           "headings": [
@@ -345,7 +345,7 @@
             {
               "id": "r4-4",
               "answer": "F",
-              "explanation": "Paragraph 4 details modern commuter features such as aluminium frames, sealed gears, dynamo lights, and puncture-resistant tyres."
+              "explanation": "Paragraph 4 details modern commuter features such as light frames, closed gears, lights powered by the wheel and strong tyres."
             },
             {
               "id": "r4-5",
@@ -719,19 +719,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Nice new helmet, Nina! I thought you were going to buy the bright yellow one."
+                    "text": "Nice new helmet, Nina! Silver looks good."
                   },
                   {
                     "speaker": "s2",
-                    "text": "I nearly did, and I also tried on a matte black one, which looked smart."
+                    "text": "Thanks, Ethan. I nearly bought the bright yellow one, but it was too tight."
                   },
                   {
                     "speaker": "s1",
-                    "text": "So why did you change your mind?"
+                    "text": "What about that matte black one?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "The yellow one felt too tight, and the black one didn't have vents, so I chose the silver helmet instead."
+                    "text": "It looked smart, but it didn't have any air holes, so I'd get too hot."
                   }
                 ]
               },
@@ -744,7 +744,7 @@
                   "Silver"
                 ],
                 "answer": 2,
-                "explanation": "Nina tried on matte black and considered bright yellow, but chose the silver helmet because the others felt too tight or lacked vents."
+                "explanation": "Nina bought the silver helmet; the yellow one was too tight and the black one had no air holes."
               }
             },
             {
@@ -803,19 +803,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "My front tyre feels soft again, Jamal. How much is a puncture repair kit at your local shop?"
+                    "text": "My front tyre feels soft again, Jamal. How much is a small patch kit at your local shop?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Well, the big metal toolbox costs twenty-four pounds, and a spare inner tube is twelve pounds."
+                    "text": "Just six pounds. I bought one last week."
                   },
                   {
                     "speaker": "s1",
-                    "text": "I only need patches and glue for my saddle bag."
+                    "text": "And a spare inner tube?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Oh, the small patch kit is just six pounds. I bought one last week."
+                    "text": "That's twelve pounds. The big metal toolbox is twenty-four, but you don't need that."
                   }
                 ]
               },
@@ -828,7 +828,7 @@
                   "Twenty-four pounds"
                 ],
                 "answer": 1,
-                "explanation": "Jamal mentions twenty-four pounds for a toolbox and twelve pounds for an inner tube, then says the small patch kit is six pounds."
+                "explanation": "The small patch kit costs six pounds; twelve pounds is the inner tube and twenty-four is the toolbox."
               }
             },
             {
@@ -887,19 +887,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Which cycling route are you taking to the office tomorrow, Cora? The canal path is really quiet."
+                    "text": "Which route are you taking to the office tomorrow, Cora?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "It is, though it gets muddy after rain. I thought about the bridge road too, but the wind is strong there."
+                    "text": "The park lane. It's smooth, and the trees keep the wind off."
                   },
                   {
                     "speaker": "s1",
-                    "text": "So you'll take the park lane instead?"
+                    "text": "Not the canal path? It's really quiet."
                   },
                   {
                     "speaker": "s2",
-                    "text": "Yes, the park lane is paved and sheltered from the wind."
+                    "text": "It gets muddy after rain. And the bridge road is far too windy."
                   }
                 ]
               },
@@ -912,7 +912,7 @@
                   "The canal path"
                 ],
                 "answer": 1,
-                "explanation": "Cora rejects the canal path because of mud and the bridge road because of wind, deciding on the park lane instead."
+                "explanation": "Cora will take the park lane; the canal path is muddy and the bridge road is windy."
               }
             },
             {
@@ -971,19 +971,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Did you lock your bike inside the underground garage today, Kiran?"
+                    "text": "Where did you leave your bike today, Kiran?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "No, the lift was out of order, and the racks by the back gate were completely full."
+                    "text": "Right beside the security desk at the main entrance."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Where did you leave it then?"
+                    "text": "Not in the underground garage?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I found an empty space right beside the security desk at the main entrance."
+                    "text": "The lift was broken. And the racks by the back gate were completely full."
                   }
                 ]
               },
@@ -996,7 +996,7 @@
                   "In the underground garage"
                 ],
                 "answer": 1,
-                "explanation": "Kiran could not use the underground garage or the full racks by the back gate, so he parked beside the security desk at the main entrance."
+                "explanation": "Kiran parked at the main entrance; the garage lift was broken and the back gate racks were full."
               }
             },
             {
@@ -1055,19 +1055,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Are you still coming to the night cycling safety class on Tuesday, Lottie?"
+                    "text": "Are you still coming to the cycling safety class, Lottie?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Actually, Tuesday clashes with my dentist appointment, and Thursday's group is already full."
+                    "text": "Yes, but I've moved to Wednesday evening."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Oh no! Can you book a different day?"
+                    "text": "Why not Tuesday?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Yes, I've just moved my place to Wednesday evening instead."
+                    "text": "I've got the dentist on Tuesday. And Thursday's group is already full."
                   }
                 ]
               },
@@ -1080,7 +1080,7 @@
                   "On Thursday"
                 ],
                 "answer": 0,
-                "explanation": "Lottie explains Tuesday clashes with the dentist and Thursday is full, so she moved her booking to Wednesday evening."
+                "explanation": "Lottie will go on Wednesday; she has the dentist on Tuesday and Thursday's group is full."
               }
             },
             {
@@ -1099,7 +1099,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Good morning, listeners. On today's commuter update, heavy rain has flooded the underpass near Oak Street. Buses are still running on High Street, and cars can use the ring road, while cyclists are asked to follow the signed detour across Green Bridge."
+                    "text": "Good morning, listeners. On today's commuter update, heavy rain has flooded the underpass near Oak Street. Buses are still running on High Street, and cars can use the ring road. Cyclists should follow the signs across Green Bridge."
                   }
                 ]
               },
@@ -1139,19 +1139,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "I'm ordering accessories for my commuter bike, Simon. Should I get a basket or a rear rack?"
+                    "text": "I'm going to order a rear rack for my bike, Simon. Then I can carry my bag on it."
                   },
                   {
                     "speaker": "s2",
-                    "text": "A front basket makes steering heavy, and a backpack leaves your shirt sweaty."
+                    "text": "Good idea, Cora. It's much steadier in traffic than a front basket."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Good point. I'll order a rear rack for my bag then."
+                    "text": "Yes, a basket makes steering heavy."
                   },
                   {
                     "speaker": "s2",
-                    "text": "That's much steadier in city traffic."
+                    "text": "And a cycling backpack makes your shirt hot and wet."
                   }
                 ]
               },
@@ -1164,7 +1164,7 @@
                   "A cycling backpack"
                 ],
                 "answer": 1,
-                "explanation": "After Simon warns against a front basket and a backpack, Cora decides to order a rear rack for her bag."
+                "explanation": "Cora will order a rear rack; a front basket makes steering heavy and a backpack makes her hot."
               }
             },
             {
@@ -1183,7 +1183,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Hi Jamal, Alec here. Thanks for offering to lend me your floor pump for the weekend race. I actually borrowed one from my neighbour this morning, and I bought a spare bell too. What I still really need is your bike lock for Saturday."
+                    "text": "Hi Jamal, Alec here. I'd like to borrow your bike lock for Saturday's race, please. That's the only thing I still need. Thanks for offering your floor pump, but my neighbour lent me one this morning. And I bought a spare bell yesterday."
                   }
                 ]
               },
@@ -1196,7 +1196,7 @@
                   "A floor pump"
                 ],
                 "answer": 0,
-                "explanation": "Alec says he already borrowed a floor pump and bought a spare bell, so he still needs Jamal's bike lock."
+                "explanation": "Alec still needs to borrow the bike lock; he already has a pump and a bell."
               }
             }
           ]
@@ -1245,15 +1245,15 @@
             "turns": [
               {
                 "speaker": "spA",
-                "text": "Speaker A: When I used to take the train and bus to work, I never knew whether my journey would take twenty-five minutes or an hour. Since I switched to cycling, I leave home at eight fifteen and arrive at my desk at eight thirty-five every single morning. Knowing my exact arrival time takes all the stress out of my mornings."
+                "text": "Speaker A: I used to take the train and bus to work. I never knew if my journey would take twenty-five minutes or an hour. Since I switched to cycling, I leave home at eight fifteen and arrive at my desk at eight thirty-five every single morning. Knowing my exact arrival time takes all the stress out of my mornings."
               },
               {
                 "speaker": "spB",
-                "text": "Speaker B: Honestly, I started riding a second-hand bike because monthly travel cards had become far too expensive. After six months without buying bus tickets or paying for gym membership, I realised I'd kept enough money in my bank account for a summer holiday. It's easily the cheapest way to cross town."
+                "text": "Speaker B: Honestly, I started riding a second-hand bike because monthly travel cards had become far too expensive. For six months I didn't buy bus tickets or pay for the gym. Then I realised I had saved enough money for a summer holiday. It's easily the cheapest way to cross town."
               },
               {
                 "speaker": "spC",
-                "text": "Speaker C: I sit in front of a computer for eight hours a day, and I never had the energy to go running after work. Riding forty minutes in the fresh air each day wakes me up in the morning and helps me sleep much better at night. I didn't expect to feel so much fitter without joining a sports club."
+                "text": "Speaker C: I sit in front of a computer for eight hours a day. I never had the energy to go running after work. Riding forty minutes in the fresh air each day wakes me up in the morning and helps me sleep much better at night. I didn't expect to feel so much fitter without joining a sports club."
               },
               {
                 "speaker": "spD",
@@ -1328,11 +1328,11 @@
               },
               {
                 "speaker": "man",
-                "text": "You're completely right about that! We both know thieves target shiny new bikes first, and a sturdy used one rides just as well. Still, I wouldn't buy one without mudguards. Nothing ruins a morning meeting faster than a stripe of muddy water up your jacket."
+                "text": "You're completely right about that! We both know thieves target shiny new bikes first, and a sturdy used one rides just as well. Still, I don't bother with mudguards. I keep waterproof trousers in my bag anyway."
               },
               {
                 "speaker": "woman",
-                "text": "Oh, I'm not worried about mudguards — I always keep waterproof trousers in my bag anyway. What I do care about is learning to fix simple things myself. Online repair videos make changing an inner tube or tightening a brake cable look straightforward enough."
+                "text": "Oh, I'd never buy one without mudguards! Nothing ruins a morning meeting faster than muddy water up your jacket. I also care about learning to fix simple things myself. Online repair videos make changing an inner tube or tightening a brake cable look quite easy."
               },
               {
                 "speaker": "man",
@@ -1364,8 +1364,8 @@
                 "The woman",
                 "Both"
               ],
-              "answer": 0,
-              "explanation": "The man says he would not buy a bike without mudguards, whereas the woman is not worried about them because she carries waterproof trousers."
+              "answer": 1,
+              "explanation": "The woman says she would never buy a bike without mudguards; the man does not bother with them."
             },
             {
               "id": "l3-3",
@@ -1431,7 +1431,7 @@
               },
               {
                 "speaker": "oscar",
-                "text": "When our council announced plans to remove one lane of car parking on Market Street to build a protected cycle path, shopkeepers feared they would lose half their regular customers overnight. I understood why they felt nervous, because delivery lorries also needed space to unload boxes every morning. Instead of forcing the design through quickly, our team spent three weeks standing outside cafés and bakeries, counting how visitors actually arrived. It turned out that nearly seventy percent of local shoppers walked or arrived by bus, and very few parked right outside the shops. We adjusted the layout to leave two clear loading bays for lorries while giving cyclists a safe kerb-separated track. Six months after opening, we expected weekend leisure riders to use it most. What genuinely surprised everyone was that morning commuter numbers doubled, and several cafés added extra pavement tables because the street felt noticeably quieter and cleaner."
+                "text": "Our council planned to remove the car parking on one side of Market Street to build a safe cycle path. Shopkeepers were afraid they would lose half their regular customers overnight. I understood why they felt nervous, because delivery lorries also needed space to unload boxes every morning. Instead of forcing the design through quickly, our team spent three weeks standing outside cafés and bakeries, counting how visitors actually arrived. It turned out that nearly seventy percent of local shoppers walked or arrived by bus, and very few parked right outside the shops. We adjusted the layout to leave two clear loading bays for lorries while giving cyclists a safe kerb-separated track. Six months after opening, we expected weekend leisure riders to use it most. What really surprised everyone was that twice as many people cycled to work in the morning. Several cafés also put more tables outside, because the street felt quieter and cleaner."
               },
               {
                 "speaker": "host",
@@ -1439,7 +1439,7 @@
               },
               {
                 "speaker": "cora",
-                "text": "Three years ago I worked in a busy city-centre bike shop, and I kept noticing the same problem: customers with flat tyres or broken gears often waited four days just to drop their bikes off, because they couldn't carry a heavy bike onto a bus during work hours. That's what pushed me to fit a workbench, wheel stand, and tool drawers inside a small electric van and drive directly to office car parks and apartment blocks. People assume the trickiest part of working from a van is dealing with rain or cold winter winds. Honestly, a pop-up canopy solves bad weather easily. The real challenge has been predicting which spare parts to pack each morning, since running out of one specific brake pad means wasting an hour driving back to the storeroom. If another mechanic asked me how to start a mobile service, I'd tell them not to advertise across the whole city at first. Focus on two or three busy neighbourhoods so you spend your day fixing bikes rather than sitting in traffic."
+                "text": "Three years ago I worked in a busy bike shop in the city centre, and I kept noticing the same problem. Customers with flat tyres or broken gears often waited four days to bring their bikes in. They couldn't carry a heavy bike onto a bus during work hours. That's why I put a workbench and tools inside a small electric van. Now I drive straight to office car parks and blocks of flats. People assume the trickiest part of working from a van is dealing with rain or cold winter winds. Honestly, a pop-up canopy solves bad weather easily. The real challenge is knowing which spare parts to pack each morning. If I run out of one kind of brake part, I waste an hour driving back to get it. If another mechanic asked me how to start a mobile service, I'd tell them not to advertise across the whole city at first. Focus on two or three busy neighbourhoods so you spend your day fixing bikes rather than sitting in traffic."
               }
             ]
           },

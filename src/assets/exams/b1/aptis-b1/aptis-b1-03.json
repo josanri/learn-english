@@ -19,77 +19,77 @@
           "type": "multiple-choice-cloze",
           "title": "Sentence comprehension: Weekend train note",
           "instructions": "Read the short email from a friend. Choose the best word for each gap (1-5).",
-          "passage": "Hi Marcus,\n\nI just got back from my weekend train trip along the coast, and I wanted to share a few tips before you go. Although the morning express was delayed by twenty minutes, I still [1] to catch the branch line at York. My friend Elena recommended booking a window seat on the left side, [2] gives you the best views of the cliffs. You should definitely [3] advantage of the two-for-one café voucher printed on the back of your paper ticket. Next month I am hoping to [4] off on a longer journey through the northern valleys with a rail pass. Let me know if you want to [5] me up on my offer to lend you my folding map!\n\nBest,\nChloe",
+          "passage": "Hi Marcus,\n\nI just got back from my weekend train trip along the coast. I wanted to give you a few tips before you go. The morning train was twenty minutes [1], but I still caught the next one at York. Try to get a window seat on the left, because the [2] of the cliffs are amazing. Remember to bring some food, as the café on the train is quite [3]. A sandwich costs almost eight pounds! The [4] back was very quiet, so I read my book all the way home. If you need a map, you can [5] mine. I don't need it until next month.\n\nBest,\nChloe",
           "questions": [
             {
               "id": "r1-1",
               "prompt": "Gap 1",
               "options": [
-                "managed",
-                "achieved",
-                "succeeded"
+                "late",
+                "early",
+                "empty"
               ],
               "answer": 0,
               "tags": [
-                "verb-patterns"
+                "word-choice"
               ],
-              "explanation": "'Managed to catch' is followed by 'to + infinitive' and means succeeded in doing something difficult; 'succeeded' uses 'in + -ing' and 'achieved' takes a noun."
+              "explanation": "Chloe still caught the next train, which shows there was a problem: the train was 'late'. 'Early' and 'empty' would not cause a problem."
             },
             {
               "id": "r1-2",
               "prompt": "Gap 2",
               "options": [
-                "where",
-                "what",
-                "which"
+                "tickets",
+                "views",
+                "seats"
               ],
-              "answer": 2,
+              "answer": 1,
               "tags": [
-                "relative-clauses"
+                "word-choice"
               ],
-              "explanation": "'Which' introduces a non-defining relative clause referring back to 'a window seat on the left side'."
+              "explanation": "From a window seat you look at the cliffs, so the 'views' are amazing; tickets and seats are not 'of the cliffs'."
             },
             {
               "id": "r1-3",
               "prompt": "Gap 3",
               "options": [
-                "make",
-                "take",
-                "do"
+                "expensive",
+                "small",
+                "busy"
               ],
-              "answer": 1,
+              "answer": 0,
               "tags": [
-                "collocations"
+                "word-choice"
               ],
-              "explanation": "'Take advantage of' is a fixed collocation meaning to make good use of an opportunity or offer."
+              "explanation": "A sandwich costs almost eight pounds, so the café is 'expensive'; the price gives the clue, not the size or the crowds."
             },
             {
               "id": "r1-4",
               "prompt": "Gap 4",
               "options": [
-                "set",
-                "put",
-                "get"
+                "station",
+                "platform",
+                "journey"
               ],
-              "answer": 0,
+              "answer": 2,
               "tags": [
-                "phrasal-verbs"
+                "word-choice"
               ],
-              "explanation": "'Set off on a journey' is the phrasal verb meaning to begin a trip."
+              "explanation": "Chloe read her book all the way home, so she is talking about the 'journey' back; you do not read all the way home on a station or a platform."
             },
             {
               "id": "r1-5",
               "prompt": "Gap 5",
               "options": [
-                "bring",
-                "take",
-                "keep"
+                "lend",
+                "borrow",
+                "sell"
               ],
               "answer": 1,
               "tags": [
-                "phrasal-verbs"
+                "word-choice"
               ],
-              "explanation": "'Take someone up on an offer' is a phrasal verb meaning to accept someone's offer."
+              "explanation": "Marcus will take Chloe's map and give it back later, so he can 'borrow' it; 'lend' is what Chloe does, and she is not selling it."
             }
           ]
         },
@@ -101,11 +101,11 @@
           "instructions": "The first sentence of the text is in the right place. Put the five sentences (A-E) into the correct order (gaps 1-5) to make a clear story.",
           "passage": "Last Saturday morning, I boarded the eight-fifteen regional train to visit a quiet market town in the hills. [1] [2] [3] [4] [5]",
           "sentences": [
-            "By the time we reached the final station at ten o'clock, the sun had cleared the clouds and the market square was buzzing with life.",
+            "We reached the last station at ten o'clock. By then the sun was out, and the market square was full of people.",
             "Soon after leaving the city suburbs behind, the track began climbing beside a winding river covered in morning mist.",
             "Because the carriage was nearly empty, I moved across the aisle so I could watch the sheep fields without glare on the glass.",
             "Halfway up the valley, the train paused at a tiny stone platform where two hikers climbed aboard with muddy boots.",
-            "I had packed a flask of hot tea and a cheese roll, which made the slow journey feel far more relaxing than driving on a motorway."
+            "I had brought hot tea and a cheese roll. The slow journey felt much more relaxing than driving on a motorway."
           ],
           "gaps": [
             {
@@ -131,7 +131,7 @@
             {
               "id": "r2-5",
               "answer": "A",
-              "explanation": "'By the time we reached the final station at ten o'clock...' concludes the journey upon arrival at the market town."
+              "explanation": "'We reached the last station at ten o'clock...' concludes the journey upon arrival at the market town."
             }
           ]
         },
@@ -145,22 +145,22 @@
             {
               "id": "A",
               "title": "Yusuf",
-              "text": "I used to drive everywhere for weekend breaks, yet I always arrived exhausted after sitting in Friday traffic jams. Taking the train completely changed that for me. Even on a three-hour ride, I can read a novel, stretch my legs, and step off right in the centre of town without hunting for a parking space. The only thing that bothers me is how confusing rail ticket prices can be if you forget to book weeks ahead."
+              "text": "I used to drive everywhere for weekend breaks, yet I always arrived exhausted after sitting in Friday traffic jams. Taking the train completely changed that for me. Even on a three-hour ride, I can read a novel and stretch my legs. Then I step off right in the centre of town without looking for a parking space. The only thing that bothers me is how confusing rail ticket prices can be if you forget to book weeks ahead."
             },
             {
               "id": "B",
               "title": "Grace",
-              "text": "For me, a slow local train is the best part of a weekend away, not just a way to get from A to B. Last month I took a tiny two-carriage line across the moors, and the guard even pointed out wild deer from the doorway. Still, I wish rural stations had better connections to local buses. Once I stepped off the platform, I had to wait fifty minutes in the rain for a lift into the village."
+              "text": "For me, a slow local train is the best part of a weekend away. It is not just a way to get from A to B. Last month I took a tiny two-carriage line across the moors, and the guard even pointed out wild deer from the doorway. Still, I wish rural stations had better connections to local buses. Once I stepped off the platform, I had to wait fifty minutes in the rain for a lift into the village."
             },
             {
               "id": "C",
               "title": "Dan",
-              "text": "People often complain that train tickets are too expensive, though I find weekend rail travel quite affordable when you use a regional pass and pack your own sandwiches. Station cafés charge a small fortune for lukewarm coffee! What I really appreciate about trains is travelling with friends: four of us can sit around a table playing cards and chatting, which is impossible in a cramped car."
+              "text": "People often complain that train tickets are too expensive. However, I find weekend rail travel quite cheap when you use a regional pass and bring your own sandwiches. Station cafés charge a small fortune for lukewarm coffee! What I really like about trains is travelling with friends. Four of us can sit around a table playing cards and chatting, which is impossible in a small car."
             },
             {
               "id": "D",
               "title": "Mei",
-              "text": "I started choosing trains over short domestic flights two years ago mainly to cut down my carbon footprint. At first I worried the longer journey would eat up too much of my Saturday, yet I quickly realised how calm I felt without airport security queues. My main tip is to travel light with a single backpack, because lifting heavy suitcases onto high overhead racks is awkward on crowded trains."
+              "text": "I started choosing trains over short domestic flights two years ago mainly to cut down my carbon footprint. At first I worried the longer journey would take too much of my Saturday. But I quickly realised how calm I felt without airport security queues. My main tip is to travel with just one backpack. Lifting heavy suitcases onto high shelves is difficult on crowded trains."
             }
           ],
           "people": [
@@ -264,7 +264,7 @@
                 "D"
               ],
               "answer": 2,
-              "explanation": "Dan loves that four friends can sit around a table playing cards and chatting, which is impossible in a cramped car."
+              "explanation": "Dan loves that four friends can sit around a table playing cards and chatting, which is impossible in a small car."
             },
             {
               "id": "r3-7",
@@ -289,27 +289,27 @@
           "paragraphs": [
             {
               "id": "1",
-              "text": "For decades, holidaymakers judged transport by a single rule: how fast it could carry them from home to a distant beach or capital city. Yet in recent years, a growing number of travellers have begun choosing the opposite approach. Instead of rushing through crowded airport terminals for a forty-minute flight, weekend visitors are stepping onto regional trains that wind slowly through valleys, stop at tiny stone platforms, and turn the journey itself into the main event of the break."
+              "text": "For many years, people on holiday only asked one question about transport. How fast could it take them to a beach or a capital city far away? Yet in recent years, a growing number of travellers have begun choosing the opposite approach. Weekend visitors no longer want to rush through crowded airports for a forty-minute flight. Instead, they are getting on regional trains that go slowly through valleys and stop at tiny stone platforms. For them, the journey itself is the main event of the break."
             },
             {
               "id": "2",
-              "text": "Railways were not always built for leisure. During the nineteenth century, engineers laid tracks across mountains and coastlines mainly to move coal, timber, and farm produce to busy ports. When motorways expanded in the nineteen-sixties, many of these quiet branch lines lost passengers and nearly closed. Today, however, those exact historic routes—crossing tall stone bridges and hugging rocky sea cliffs—have been rediscovered by walkers, cyclists, and photographers looking for views that no motorway can offer."
+              "text": "Railways were not always built for leisure. During the nineteenth century, engineers laid tracks across mountains and coastlines mainly to move coal, timber, and farm produce to busy ports. When motorways expanded in the nineteen-sixties, many of these quiet branch lines lost passengers and nearly closed. Today, however, those same old routes cross tall stone bridges and run along rocky sea cliffs. Walkers, cyclists and photographers have found them again, looking for views that no motorway can offer."
             },
             {
               "id": "3",
-              "text": "One reason slow rail trips appeal to modern workers is the rare chance to disconnect from constant hurry. On a motorway, a driver must concentrate on traffic lanes for hours, and on a budget flight, passengers spend half their time standing in security queues. On a regional train, once your ticket is checked, your time belongs completely to you. You can watch rain sweep across green hills, sketch in a notebook, or read a paperback without checking a clock."
+              "text": "One reason slow rail trips appeal to modern workers is the rare chance to disconnect from constant hurry. On a motorway, a driver must watch the traffic for hours. On a cheap flight, passengers spend half their time standing in security queues. On a regional train, once your ticket is checked, your time belongs completely to you. You can watch rain sweep across green hills, sketch in a notebook, or read a paperback without checking a clock."
             },
             {
               "id": "4",
-              "text": "Local economies along quieter railway lines are also seeing welcome benefits. Unlike high-speed express trains that roar past small towns without stopping, slow weekend services drop visitors directly onto village high streets. Passengers step off for an hour to buy fresh bread from a family bakery, browse a second-hand bookshop, or eat lunch at a station café before catching the afternoon train onwards. That steady flow of weekend visitors helps keep rural shops open all year."
+              "text": "Local economies along quieter railway lines are also seeing welcome benefits. Unlike high-speed express trains that roar past small towns without stopping, slow weekend services drop visitors directly onto village high streets. Passengers get off for an hour to buy fresh bread from a family bakery or look around a second-hand bookshop. Some eat lunch at a station café before catching the afternoon train. That steady flow of weekend visitors helps keep rural shops open all year."
             },
             {
               "id": "5",
-              "text": "At the same time, overnight sleeper trains are making a remarkable comeback across several countries. After years of being replaced by cheap airlines, night routes with comfortable bunks and breakfast trays are selling out weeks in advance. Travellers enjoy falling asleep as the train leaves one city and waking up to mountain scenery hundreds of kilometres away, saving the cost of a hotel night while avoiding the tired rush of an early-morning flight."
+              "text": "At the same time, overnight sleeper trains are making a remarkable comeback across several countries. After years of being replaced by cheap airlines, night routes with comfortable bunks and breakfast trays are selling out weeks in advance. Travellers enjoy falling asleep as the train leaves one city and waking up to mountains hundreds of kilometres away. They save the cost of a hotel night and avoid the tiring rush of an early-morning flight."
             },
             {
               "id": "6",
-              "text": "Environmental awareness plays a major role in this shift as well. Transport studies consistently show that an electric or modern diesel train produces far fewer emissions per passenger than a car or a short-haul plane. For travellers who love exploring new regions yet feel uneasy about air travel, switching to weekend rail trips offers a practical compromise. You do not have to give up seeing new places; you simply choose closer destinations and enjoy the slower pace."
+              "text": "Environmental awareness plays a major role in this shift as well. Studies show that a modern train produces much less pollution per passenger than a car or a plane on a short journey. For travellers who love exploring new regions yet feel uneasy about air travel, switching to weekend rail trips offers a practical compromise. You do not have to give up seeing new places; you simply choose closer destinations and enjoy the slower pace."
             },
             {
               "id": "7",
@@ -668,7 +668,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Hi, this is Elena calling about our weekend train to Stonebridge. The regular departure is at eight twenty, and we're due to arrive at ten forty. However, track checks mean our train will leave at eight fifty-five instead, so don't rush to the platform too early."
+                    "text": "Hi, this is Elena calling about our weekend train to Stonebridge. Because of track checks, our train will leave at eight fifty-five, not at the usual time of eight twenty. We should still arrive before eleven, so we won't miss much. We were meant to arrive at ten forty."
                   }
                 ]
               },
@@ -681,7 +681,7 @@
                   "At eight fifty-five"
                 ],
                 "answer": 2,
-                "explanation": "Elena says the regular departure is eight twenty and arrival is ten forty, but due to track checks the train will leave at eight fifty-five."
+                "explanation": "Elena says the train will leave at eight fifty-five; eight twenty is the usual time and ten forty was the planned arrival time."
               }
             },
             {
@@ -708,19 +708,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "I'm booking our weekend seats on the coastal express, Chloe. Do you still want a quiet carriage seat?"
+                    "text": "I'm booking our weekend seats on the coastal express, Chloe. What kind of seat do you want?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I was thinking about the quiet carriage, and I also checked the dining car, though the dining car has no window tables left."
+                    "text": "A standard table seat, please. I want to chat and play cards during the ride."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Okay, so quiet carriage it is?"
+                    "text": "Not the quiet carriage, then?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Actually, I want to chat and play cards during the ride, so let's pick a standard table seat instead."
+                    "text": "No, we'd have to whisper all day. And the dining car has no window tables left anyway."
                   }
                 ]
               },
@@ -733,7 +733,7 @@
                   "A dining car seat"
                 ],
                 "answer": 1,
-                "explanation": "Chloe considers the quiet carriage and checks the dining car, but chooses a standard table seat so they can chat and play cards."
+                "explanation": "Chloe wants a standard table seat to chat and play cards; the quiet carriage is too quiet and the dining car is full."
               }
             },
             {
@@ -792,19 +792,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "How are you getting from the village station up to the lighthouse tomorrow, Grace? Are you renting a bicycle?"
+                    "text": "How are you getting from the village station up to the lighthouse tomorrow, Grace?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I planned to, Yusuf, except the bike rental hut closes on Sundays during winter."
+                    "text": "I'll walk. The coastal footpath only takes thirty minutes on foot."
                   },
                   {
                     "speaker": "s1",
-                    "text": "There's a local shuttle bus from the square, isn't there?"
+                    "text": "Isn't there a shuttle bus from the square?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Only once every two hours, so I'm going to take the coastal footpath on foot instead. It's only thirty minutes."
+                    "text": "Only once every two hours. And the bike rental hut is closed on Sundays in winter, so I can't hire a bicycle."
                   }
                 ]
               },
@@ -817,7 +817,7 @@
                   "On foot"
                 ],
                 "answer": 2,
-                "explanation": "Grace says the bike rental is closed on Sundays and the shuttle bus is infrequent, so she will walk along the coastal footpath."
+                "explanation": "Grace will go on foot along the coastal footpath; the bus is not frequent and the bicycle hire is closed."
               }
             },
             {
@@ -876,19 +876,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Did you pick up a souvenir from the historic railway museum in York, Dan?"
+                    "text": "Did you pick up a souvenir from the railway museum in York, Dan?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Yes! I nearly bought a framed vintage poster, though I worried the glass would crack in my backpack."
+                    "text": "Yes, an illustrated guidebook about mountain lines. It's beautiful."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Makes sense. What about those wool travel blankets?"
+                    "text": "I thought you wanted one of those framed posters."
                   },
                   {
                     "speaker": "s2",
-                    "text": "They were lovely, just too bulky to carry on the train home, so I bought an illustrated guidebook about mountain lines instead."
+                    "text": "I was worried the glass would crack in my backpack. And the wool travel blankets were too big to carry on the train home."
                   }
                 ]
               },
@@ -901,7 +901,7 @@
                   "An illustrated guidebook"
                 ],
                 "answer": 2,
-                "explanation": "Dan rejected the framed poster as fragile and the wool blanket as too bulky, and bought an illustrated guidebook instead."
+                "explanation": "Dan bought an illustrated guidebook; the framed poster could break and the wool blanket was too big."
               }
             },
             {
@@ -1044,19 +1044,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "You look tired, Sofia. Was your coastal train delayed because of heavy snow on the tracks?"
+                    "text": "You look tired, Sofia. Why did you get back so late?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "No, the weather was actually clear and sunny, and my ticket worked fine at the barriers."
+                    "text": "I fell asleep by the window and missed my stop. I had to wait in the next town for a train back."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Then why did you get back so late?"
+                    "text": "So it wasn't snow on the tracks?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I fell asleep near the window and missed my stop, so I had to ride all the way to the next town and wait for a train back."
+                    "text": "No, the weather was clear and sunny. And my ticket worked fine at the barrier."
                   }
                 ]
               },
@@ -1069,7 +1069,7 @@
                   "She missed her stop"
                 ],
                 "answer": 2,
-                "explanation": "Sofia says the weather was clear and her ticket worked fine, but she fell asleep and missed her stop."
+                "explanation": "Sofia missed her stop because she fell asleep; there was no snow and her ticket did not fail at the barrier."
               }
             },
             {
@@ -1088,7 +1088,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Celebrate Heritage Rail Day at Oakwood Station this Saturday! For four pounds, visitors can climb inside an old steam engine cab, and at three o'clock there is a model railway exhibition for six pounds. Best of all, our local history group is offering a free guided walk along the Victorian stone viaduct."
+                    "text": "Celebrate Heritage Rail Day at Oakwood Station this Saturday! For four pounds, visitors can climb inside an old steam engine. At three o'clock there is a model railway show for six pounds. Best of all, our local history group is offering a free guided walk along the Victorian stone viaduct."
                   }
                 ]
               },
@@ -1128,19 +1128,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Our train leaves in twenty minutes, Mei. Have you got your paper rail pass in your coat pocket?"
+                    "text": "Our train leaves in twenty minutes, Mei. Are you ready?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Yes, my rail pass is zipped inside my wallet, right next to my headphones."
+                    "text": "Almost. I still need my phone charger. It's plugged into the wall beside my desk."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Awesome. What about your phone charger for the weekend?"
+                    "text": "And your rail pass?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Oh no, thanks for asking! It's still plugged into the wall beside my desk. Give me a second to grab it."
+                    "text": "It's in my wallet, right next to my headphones. Give me a second to get the charger."
                   }
                 ]
               },
@@ -1153,7 +1153,7 @@
                   "Her phone charger"
                 ],
                 "answer": 2,
-                "explanation": "Mei already has her rail pass and headphones, but her phone charger is still plugged into the wall beside her desk."
+                "explanation": "Mei still needs to pack her phone charger; her rail pass and headphones are already in her wallet."
               }
             },
             {
@@ -1172,7 +1172,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Attention Rail Rover members, we are arriving at Harbour End in five minutes. Don't worry about collecting group maps or checking the return timetable — I have both of those in my folder. Before we step onto the platform, please check the luggage rack above your seat so nobody leaves a jacket behind."
+                    "text": "Attention, Rail Rover members, we arrive at Harbour End in five minutes. Before we get off, please check the luggage rack above your seat so nobody leaves a jacket behind. Don't worry about the group maps or the return timetable. I have both of those in my folder."
                   }
                 ]
               },
@@ -1185,7 +1185,7 @@
                   "Collect a group map"
                 ],
                 "answer": 0,
-                "explanation": "Grace says she has the maps and return timetable, and asks members to check the luggage rack above their seats so nothing is left behind."
+                "explanation": "Grace asks members to check the luggage rack; she already has the maps and the timetable."
               }
             }
           ]
@@ -1234,15 +1234,15 @@
             "turns": [
               {
                 "speaker": "spA",
-                "text": "Speaker A: When I used to drive to the coast on Fridays, I spent hours staring at brake lights on the motorway and arrived too tense to enjoy dinner. On a regional train, I open my book before we even leave the city, sip hot tea, and watch green fields roll past. My weekend break actually begins the moment I sit down."
+                "text": "Speaker A: I used to drive to the coast on Fridays. I spent hours looking at brake lights on the motorway and arrived too stressed to enjoy dinner. On a regional train, I open my book before we even leave the city, sip hot tea, and watch green fields roll past. My weekend break actually begins the moment I sit down."
               },
               {
                 "speaker": "spB",
-                "text": "Speaker B: I'm an amateur photographer, and slow branch lines take me into narrow valleys and across old stone bridges that you simply cannot see from main roads. Even better, because the local train moves at a gentle pace, I can spot birds along the riverbanks and plan where to walk after stepping off at the next village."
+                "text": "Speaker B: I take photos as a hobby. Slow branch lines take me into narrow valleys and across old stone bridges that you can't see from main roads. Even better, the local train moves slowly, so I can spot birds by the river. I can also plan where to walk after I get off at the next village."
               },
               {
                 "speaker": "spC",
-                "text": "Speaker C: Whenever my cousins visit from out of town, we buy a cheap weekend rail pass and hop off at two or three tiny market towns in one afternoon. Instead of paying for petrol and expensive city car parks, we spend that money on fresh pastries at station bakeries and small gifts from local shops."
+                "text": "Speaker C: Whenever my cousins visit, we buy a cheap weekend rail pass. Then we get off at two or three tiny market towns in one afternoon. We don't pay for petrol or expensive city car parks. Instead, we spend that money on fresh cakes at station bakeries and small gifts from local shops."
               },
               {
                 "speaker": "spD",
@@ -1313,11 +1313,11 @@
             "turns": [
               {
                 "speaker": "woman",
-                "text": "I took the overnight sleeper train up to the northern highlands last Friday, and a woman in my carriage said she travels that way every month. Have you noticed how nice it is to arrive in the mountains early in the morning without wasting a whole daylight day travelling?"
+                "text": "I took the night train up to the northern mountains last Friday. A woman in my carriage said she travels that way every month. Have you noticed how nice it is to arrive in the mountains early in the morning without wasting a whole daylight day travelling?"
               },
               {
                 "speaker": "man",
-                "text": "Oh, completely! Waking up to mountain views with a fresh coffee beats losing Saturday morning on a motorway. Still, I barely slept a wink on the sleeper train I tried last year. The corridor doors kept banging every time someone walked past, so I arrived exhausted."
+                "text": "Oh, completely! We both agree on that one. Waking up to mountain views with a fresh coffee beats losing Saturday morning on a motorway. Still, I barely slept a wink on the sleeper train I tried last year. The corridor doors kept banging every time someone walked past, so I arrived exhausted."
               },
               {
                 "speaker": "woman",
@@ -1325,11 +1325,11 @@
               },
               {
                 "speaker": "man",
-                "text": "True, replacement buses are awful, though I check the engineering calendar before booking so it rarely catches me out. What we both really need, though, is simpler ticket pricing. Half the time, two single tickets cost less than a return, which makes no sense at all."
+                "text": "True, replacement buses are awful, though I check the engineering calendar before booking so it rarely catches me out. What I really want, though, is simpler ticket pricing. Half the time, two single tickets cost less than a return, which makes no sense at all."
               },
               {
                 "speaker": "woman",
-                "text": "Yes, I couldn't agree more! Buying a weekend train ticket ought to be straightforward instead of feeling like a maths puzzle."
+                "text": "Honestly, the prices don't bother me. I always buy a weekend pass, so I never see those strange fares."
               }
             ]
           },
@@ -1375,8 +1375,8 @@
                 "The woman",
                 "Both"
               ],
-              "answer": 2,
-              "explanation": "The man says ticket pricing makes no sense and needs to be simpler, and the woman replies that she couldn't agree more."
+              "answer": 0,
+              "explanation": "The man says ticket pricing makes no sense; the woman says the prices do not bother her because she always buys a weekend pass."
             }
           ]
         },
@@ -1420,7 +1420,7 @@
               },
               {
                 "speaker": "ben",
-                "text": "Before I boarded the West Cliff branch line last autumn, readers warned me that the old two-carriage train had no Wi-Fi, no power sockets, and a very bumpy track. I expected that to bother me, since I usually type notes on my laptop while travelling. Instead, losing my internet connection forced me to look out the window for three straight hours, watching fishing boats bob in tiny harbours just metres below the railway wall. We paused for twenty minutes at a quiet seaside halt so an express train could pass. Rather than complaining, half the passengers stepped onto the sunny platform to buy warm scones from a tiny wooden kiosk. That unplanned stop reminded me why slow rail travel feels so refreshing: you stop treating every minute like a race and start noticing the small towns you pass through."
+                "text": "Last autumn I took the West Cliff branch line. Before I went, readers warned me that the old train had no Wi-Fi, no sockets for chargers and a very bumpy track. I expected that to bother me, since I usually type notes on my laptop while travelling. Without the internet, I looked out of the window for three hours. I watched fishing boats in tiny harbours just metres below the railway wall. We paused for twenty minutes at a quiet seaside halt so an express train could pass. Rather than complaining, half the passengers stepped onto the sunny platform to buy warm scones from a tiny wooden kiosk. That stop reminded me why slow rail travel feels so good. You stop treating every minute like a race, and you start noticing the small towns you pass through."
               },
               {
                 "speaker": "host",
@@ -1428,7 +1428,7 @@
               },
               {
                 "speaker": "mei",
-                "text": "Our village railway station still had trains stopping every hour, yet the Victorian brick ticket office had stood locked and dusty for nearly fifteen years. Everyone assumed it would cost a fortune to repair the roof and repaint the wooden benches. Once we opened the shutters, though, the stonework was surprisingly dry and solid. Our hardest job wasn't the building work at all — it was persuading commuters and weekend hikers that the space was actually open to use rather than private property. Things changed only after we put a bright chalkboard outside advertising free walking maps and hot tea for arriving passengers. Now cyclists leave muddy boots on the porch, locals swap paperbacks on the shelves, and my main advice to other village groups is to start with one welcoming weekly event rather than waiting until every room looks perfect."
+                "text": "Trains still stopped at our village station every hour. But the old brick ticket office had been locked and dusty for nearly fifteen years. Everyone assumed it would cost a fortune to repair the roof and repaint the wooden benches. Once we opened the shutters, though, the stonework was surprisingly dry and solid. Our hardest job wasn't the building work at all. It was telling people on their way to work, and weekend walkers, that the space was open to everyone. Things changed only after we put a bright chalkboard outside advertising free walking maps and hot tea for arriving passengers. Now cyclists leave muddy boots by the door, and locals swap books on the shelves. My main advice to other village groups is to start with one friendly event every week. Don't wait until every room looks perfect."
               }
             ]
           },

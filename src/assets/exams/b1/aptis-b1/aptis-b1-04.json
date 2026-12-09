@@ -19,77 +19,77 @@
           "type": "multiple-choice-cloze",
           "title": "Sentence comprehension: Trail note",
           "instructions": "Read the short email from a friend. Choose the best word for each gap (1-5).",
-          "passage": "Hi Lucas,\n\nI wanted to tell you about my first weekend with the local trail running group. I was worried that I might not [1] up with the faster runners, so I joined the steady-pace group on Saturday morning. Our leader reminded everyone to [2] attention to tree roots and loose stones on the steep forest path. Halfway up the ridge, we stopped at a wooden shelter, [3] gave us a chance to catch our breath and drink some water. You do not need to own expensive gear to start, because any pair of sturdy shoes will [4] well on dry tracks. Let me know if you feel like coming [5] with us next Sunday!\n\nBest,\nGemma",
+          "passage": "Hi Lucas,\n\nI wanted to tell you about my first weekend with the local running group. I was worried I would be too [1], but the group was happy to run at my speed. The path through the forest was quite [2], so we walked up the last part of the hill. At the top we stopped to drink some water and [3] for a few minutes. I was really [4] when I got home, so I went to bed at nine o'clock! You don't need special shoes to start, just a pair that is [5] to run in. Why don't you come with us next Sunday?\n\nBest,\nGemma",
           "questions": [
             {
               "id": "r1-1",
               "prompt": "Gap 1",
               "options": [
-                "keep",
-                "hold",
-                "stay"
+                "slow",
+                "tall",
+                "quiet"
               ],
               "answer": 0,
               "tags": [
-                "phrasal-verbs"
+                "word-choice"
               ],
-              "explanation": "'Keep up with' is a phrasal verb meaning to move at the same speed as others; 'hold' and 'stay' do not form this phrasal verb."
+              "explanation": "The group ran at Gemma's speed, so she was worried she would be too 'slow'; being tall or quiet has nothing to do with speed."
             },
             {
               "id": "r1-2",
               "prompt": "Gap 2",
               "options": [
-                "give",
-                "make",
-                "pay"
+                "flat",
+                "steep",
+                "wide"
               ],
-              "answer": 2,
+              "answer": 1,
               "tags": [
-                "collocations"
+                "word-choice"
               ],
-              "explanation": "'Pay attention to' is a fixed collocation meaning to watch or listen carefully; 'give' and 'make' do not collocate with 'attention to'."
+              "explanation": "They walked up the last part of the hill, so the path was 'steep'; you would not need to walk on a flat or wide path."
             },
             {
               "id": "r1-3",
               "prompt": "Gap 3",
               "options": [
-                "what",
-                "which",
-                "where"
+                "rest",
+                "shout",
+                "shop"
               ],
-              "answer": 1,
+              "answer": 0,
               "tags": [
-                "relative-clauses"
+                "word-choice"
               ],
-              "explanation": "'Which' introduces a non-defining relative clause referring to the whole action of stopping at the shelter."
+              "explanation": "After running up a hill you stop to drink and 'rest'; there are no shops in the forest, and shouting does not fit."
             },
             {
               "id": "r1-4",
               "prompt": "Gap 4",
               "options": [
-                "serve",
-                "act",
-                "work"
+                "bored",
+                "tired",
+                "angry"
               ],
-              "answer": 2,
+              "answer": 1,
               "tags": [
                 "word-choice"
               ],
-              "explanation": "'Work well' means function effectively in this context; 'act' and 'serve' do not fit naturally with 'shoes' on a track."
+              "explanation": "Gemma went to bed at nine o'clock, which shows she was 'tired'; nothing in the letter suggests she was bored or angry."
             },
             {
               "id": "r1-5",
               "prompt": "Gap 5",
               "options": [
-                "along",
-                "across",
-                "apart"
+                "comfortable",
+                "expensive",
+                "famous"
               ],
               "answer": 0,
               "tags": [
-                "phrasal-verbs"
+                "word-choice"
               ],
-              "explanation": "'Come along' means to join someone in an activity or go somewhere with them."
+              "explanation": "Gemma says special shoes are not needed, only shoes that feel good, so they must be 'comfortable'; 'expensive' is the opposite of her advice."
             }
           ]
         },
@@ -99,7 +99,7 @@
           "type": "gapped-text",
           "title": "Text cohesion: First hill race",
           "instructions": "The first sentence of the text is in the right place. Put the five sentences (A-E) into the correct order (gaps 1-5) to make a clear story.",
-          "passage": "At eight o'clock on Sunday morning, I stood near the wooden gate at the bottom of Pine Hill, waiting for my first ten-kilometre trail race to begin. [1] [2] [3] [4] [5]",
+          "passage": "At eight o'clock on Sunday morning, I stood near the wooden gate at the bottom of Pine Hill. I was waiting for my first ten-kilometre trail race to begin. [1] [2] [3] [4] [5]",
           "sentences": [
             "Once we reached the grassy summit, the cool breeze cooled my face and I could see the whole valley below.",
             "When the whistle finally blew, around eighty runners set off slowly along a narrow, muddy path between the trees.",
@@ -155,12 +155,12 @@
             {
               "id": "C",
               "title": "Holly",
-              "text": "Living in a flat with no garden, I rely on outdoor fitness parks and hill paths to get fresh air after sitting at a desk all day. In winter, though, dark afternoons and icy pavements make outdoor running tricky. When the weather turns freezing, I switch to indoor swimming rather than risking a twisted ankle on slippery mud. I also wish local councils would put clearer distance signs along popular woodland routes."
+              "text": "I live in a flat with no garden. After sitting at a desk all day, I use outdoor fitness parks and hill paths to get fresh air. In winter, though, dark afternoons and icy pavements make outdoor running tricky. When the weather turns freezing, I switch to indoor swimming rather than risking a twisted ankle on slippery mud. I also wish local councils would put clearer distance signs along popular woodland routes."
             },
             {
               "id": "D",
               "title": "Omar",
-              "text": "I started trail running after injuring my knee on hard city pavements two years ago. Running on soft grass and earth is much gentler on my joints, and I have not had any pain since I made the change. Unlike road races where everyone stares at their watches, trail runners rarely care about finishing times. Most people I meet on the hills are happy to slow down and enjoy the scenery."
+              "text": "I started trail running after injuring my knee on hard city pavements two years ago. Running on soft grass and earth is much kinder to my knees. I have not had any pain since I made the change. Unlike road races where everyone stares at their watches, trail runners rarely care about finishing times. Most people I meet on the hills are happy to slow down and enjoy the scenery."
             }
           ],
           "people": [
@@ -293,7 +293,7 @@
             },
             {
               "id": "2",
-              "text": "During the 1970s, a major running boom swept through large cities, and millions of people bought cushioned trainers to jog on flat pavements and park lanes. While road running grew rapidly, a smaller group of runners began leaving busy streets behind to explore forest tracks and coastal cliffs. They preferred quiet natural paths over traffic noise and hard concrete. By the 1990s, outdoor sports companies noticed this trend and started designing lighter shoes with deeper rubber grips for mud and rock."
+              "text": "In the 1970s, running became very popular in big cities. Millions of people bought soft trainers to run on flat pavements and park paths. While road running grew rapidly, a smaller group of runners began leaving busy streets behind to explore forest tracks and coastal cliffs. They preferred quiet natural paths over traffic noise and hard concrete. By the 1990s, outdoor sports companies noticed this trend and started designing lighter shoes with deeper rubber grips for mud and rock."
             },
             {
               "id": "3",
@@ -305,11 +305,11 @@
             },
             {
               "id": "5",
-              "text": "At the same time, outdoor fitness requires sensible preparation because weather and light can change quickly away from town centres. A sunny valley can turn cold and windy at the top of a ridge, and a dry path can become slippery after twenty minutes of rain. Experienced club leaders always remind newcomers to check the forecast, carry a charged phone, and tell someone which route they plan to follow before setting off alone."
+              "text": "At the same time, outdoor fitness requires sensible preparation because weather and light can change quickly away from town centres. It can be sunny in a valley but cold and windy at the top of a hill. A dry path can also become slippery after twenty minutes of rain. Club leaders always tell new runners to check the weather and carry a charged phone. Before running alone, they should also tell someone which route they plan to follow."
             },
             {
               "id": "6",
-              "text": "As trail running has become more popular, national parks and local charities have noticed extra wear on fragile paths. When dozens of runners step off a muddy track to keep their shoes clean, the path slowly widens and damages nearby plants. To protect the countryside, many running clubs now teach simple trail manners: stay on the marked route even through puddles, carry all snack wrappers home, and step aside politely for walkers and cyclists."
+              "text": "As trail running has become more popular, national parks and local charities have noticed extra wear on fragile paths. When dozens of runners step off a muddy track to keep their shoes clean, the path slowly widens and damages nearby plants. To protect the countryside, many running clubs now teach simple rules. Stay on the marked route, even through puddles, and take all your rubbish home. Also, step aside politely for walkers and cyclists."
             },
             {
               "id": "7",
@@ -675,7 +675,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Hi, this is Gemma from the Ridge Runners Club. I'm calling about tomorrow's morning trail session. We usually set off from the car park at eight o'clock, and our stretching warm-up begins at seven forty-five. However, the park gate stays locked until later on Sundays, so we will start running at eight thirty instead. Please arrive ten minutes before that."
+                    "text": "Hi, this is Gemma from the Ridge Runners Club, about tomorrow's trail session. We'll start running at eight thirty, because the park gate stays locked until later on Sundays. Usually we leave the car park at eight o'clock, after a warm-up at seven forty-five. Please arrive ten minutes early."
                   }
                 ]
               },
@@ -688,7 +688,7 @@
                   "At seven forty-five"
                 ],
                 "answer": 1,
-                "explanation": "Gemma says they usually set off at eight o'clock after a seven forty-five warm-up, but because of the locked gate they will start running at eight thirty instead."
+                "explanation": "Gemma says they will start at eight thirty; eight o'clock is the usual start and seven forty-five is the usual warm-up."
               }
             },
             {
@@ -715,19 +715,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Are you wearing your blue waterproof jacket for the hill run today, Aisha?"
+                    "text": "What are you wearing for the hill run today, Aisha?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I packed it in my bag, and I also brought my yellow windbreaker, though the forecast says the rain has stopped."
+                    "text": "Just my grey fleece. It's quite warm in the sun now."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Oh, great. So you'll just run in the yellow one?"
+                    "text": "Not your blue waterproof jacket?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Actually, it's quite warm in the sun now, so I'll leave both in my bag and just wear my grey fleece."
+                    "text": "The rain has stopped, so I'll leave it in my bag with my yellow windbreaker."
                   }
                 ]
               },
@@ -740,7 +740,7 @@
                   "A yellow windbreaker"
                 ],
                 "answer": 0,
-                "explanation": "Aisha packed the blue jacket and yellow windbreaker, but decides it is warm enough to leave both in her bag and wear her grey fleece."
+                "explanation": "Aisha will wear her grey fleece; the waterproof jacket and the windbreaker stay in her bag."
               }
             },
             {
@@ -799,19 +799,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Are you taking the train to the forest trailhead on Saturday, Holly?"
+                    "text": "How are you getting to the forest on Saturday, Holly?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I checked the timetable, and the early train doesn't run on weekends until next month."
+                    "text": "My neighbour Omar is driving there anyway, so I'm going with him."
                   },
                   {
                     "speaker": "s1",
-                    "text": "I'd pick you up in my car, except it's at the garage having new brakes fitted."
+                    "text": "Good. I'd take you in my car, but it's at the garage."
                   },
                   {
                     "speaker": "s2",
-                    "text": "No problem, Kieran. My neighbour Omar is driving there anyway, so I'm riding with him."
+                    "text": "Thanks, Kieran. And the early train doesn't run at weekends until next month."
                   }
                 ]
               },
@@ -824,7 +824,7 @@
                   "In Kieran's car"
                 ],
                 "answer": 1,
-                "explanation": "The early train is not running and Kieran's car is at the garage, so Holly will ride with her neighbour Omar."
+                "explanation": "Holly is going with her neighbour Omar; Kieran's car is at the garage and there is no early train."
               }
             },
             {
@@ -883,19 +883,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "That was a tough ten-kilometre run, Bea! Shall we grab a hot lunch at the park café?"
+                    "text": "That was a tough run, Bea! Shall we get soup and sandwiches at the park café?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I'd love to, Omar, though I left my wallet at home, so I can't buy soup or sandwiches."
+                    "text": "I'd love to, Omar, but I left my wallet at home."
                   },
                   {
                     "speaker": "s1",
-                    "text": "I have a spare banana and some oat bars in my backpack if you're hungry."
+                    "text": "I have a banana and some oat bars in my backpack."
                   },
                   {
                     "speaker": "s2",
-                    "text": "A banana sounds perfect right now, thank you! I'll save the oat bars for later."
+                    "text": "Great, the banana, please! I'll keep the oat bars for later."
                   }
                 ]
               },
@@ -908,7 +908,7 @@
                   "A banana"
                 ],
                 "answer": 2,
-                "explanation": "Bea cannot buy soup or sandwiches at the café because she forgot her wallet, and she chooses a banana now while saving the oat bars for later."
+                "explanation": "Bea will eat the banana now; she has no money for soup and sandwiches and keeps the oat bars for later."
               }
             },
             {
@@ -967,19 +967,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Did you sign up for the fifteen-kilometre mountain race next month, Tom?"
+                    "text": "Which race did you sign up for next month, Tom?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I nearly entered that one, Zara, and I also looked at the five-kilometre fun run."
+                    "text": "The ten-kilometre forest challenge. It's hard enough without killing my legs."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Five kilometres seems a bit short for you! Which did you pick in the end?"
+                    "text": "Not the fifteen-kilometre mountain race?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I chose the ten-kilometre forest challenge. It feels challenging enough without exhausting my legs."
+                    "text": "That's too long for me this year. And the five-kilometre fun run is a bit short."
                   }
                 ]
               },
@@ -992,7 +992,7 @@
                   "The fifteen-kilometre race"
                 ],
                 "answer": 0,
-                "explanation": "Tom nearly entered the fifteen-kilometre race and looked at the five-kilometre run, but he finally chose the ten-kilometre forest challenge."
+                "explanation": "Tom entered the ten-kilometre challenge; the fifteen-kilometre race is too long and the five-kilometre run is too short."
               }
             },
             {
@@ -1051,19 +1051,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "My right ankle feels a bit sore after that rocky downhill path, Gemma."
+                    "text": "My right ankle feels a bit sore after that rocky path, Gemma."
                   },
                   {
                     "speaker": "s2",
-                    "text": "You should rest it tonight! Are you going to use an ice pack or a warm bath?"
+                    "text": "Rest it tonight. What are you going to do first?"
                   },
                   {
                     "speaker": "s1",
-                    "text": "I usually put ice on right away, though my doctor told me to wrap it in an elastic bandage first."
+                    "text": "My doctor told me to wrap it in a bandage first. Then I'll put ice on it."
                   },
                   {
                     "speaker": "s2",
-                    "text": "Good idea. Let's skip Wednesday's sprint session too, just to be safe."
+                    "text": "Good. Don't have a warm bath tonight, though. And let's skip Wednesday's session."
                   }
                 ]
               },
@@ -1076,7 +1076,7 @@
                   "Take a warm bath"
                 ],
                 "answer": 1,
-                "explanation": "Although Lucas usually uses ice, he says his doctor told him to wrap it in an elastic bandage first."
+                "explanation": "Lucas will wrap his ankle in a bandage first, then use ice; Gemma tells him not to have a warm bath."
               }
             },
             {
@@ -1095,7 +1095,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Hi Kieran, this is Holly. I'm waiting for you before our evening park workout. I'm not at the main fountain because they're cleaning it today, and the wooden bench by the tennis courts is already full of people. Come and meet me beside the cycle rack near the south entrance."
+                    "text": "Hi Kieran, this is Holly. I'm waiting for you before our evening park workout. I'm not at the main fountain, because they're cleaning it today. And the wooden bench by the tennis courts is already full of people. Come and meet me beside the cycle rack near the south entrance."
                   }
                 ]
               },
@@ -1135,19 +1135,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Have you packed everything for tomorrow's dawn trail run, Bea? Got your headlamp and your phone?"
+                    "text": "Have you packed everything for tomorrow's early run, Bea?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Yes, my headlamp has fresh batteries and my phone is fully charged in my pocket."
+                    "text": "Not quite. My paper trail map is still on the kitchen table, in case there's no signal."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Great. What about your paper trail map, just in case there's no signal?"
+                    "text": "And your headlamp and phone?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Oh, thanks for asking! It's still sitting on my kitchen table. I'll go and put it in my bag right now."
+                    "text": "My headlamp has new batteries, and my phone is charged in my pocket. I'll just go and get the map."
                   }
                 ]
               },
@@ -1160,7 +1160,7 @@
                   "Her paper trail map"
                 ],
                 "answer": 2,
-                "explanation": "Bea already has her headlamp and charged phone, but her paper trail map is still on the kitchen table."
+                "explanation": "Bea still needs to pack her paper map; her headlamp and phone are ready."
               }
             },
             {
@@ -1179,7 +1179,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Well done, everyone, that was a great outdoor fitness circuit! Don't worry about collecting the orange cones or carrying the skipping ropes back to the shed, as I'll gather those up myself in a moment. Before you head home, please wipe down the exercise mats with the clean cloths in that blue bucket."
+                    "text": "Well done, everyone, that was a great outdoor fitness circuit! Don't worry about collecting the orange cones or carrying the skipping ropes back to the shed. I'll do that myself in a moment. Before you head home, please wipe down the exercise mats with the clean cloths in that blue bucket."
                   }
                 ]
               },
@@ -1253,7 +1253,7 @@
               },
               {
                 "speaker": "spD",
-                "text": "Speaker D: My job keeps me sitting in front of bright computer screens from nine until six, so by evening my head feels heavy and tense. Going for a thirty-minute trail run in the woods clears my mind faster than anything else. I always sleep much more deeply on nights when I've been outside in the fresh air."
+                "text": "Speaker D: In my job I sit in front of a computer from nine until six. By the evening my head feels heavy and tired. Going for a thirty-minute trail run in the woods clears my mind faster than anything else. I always sleep much more deeply on nights when I've been outside in the fresh air."
               }
             ]
           },
@@ -1320,19 +1320,19 @@
             "turns": [
               {
                 "speaker": "woman",
-                "text": "I ran that ten-kilometre forest event on Sunday, and I have to say it was much friendlier than big city road races. Everyone stopped to help a runner who slipped in the mud! Don't you think small trail events have a warmer atmosphere?"
+                "text": "I ran that ten-kilometre forest event on Sunday. Everyone stopped to help a runner who slipped in the mud! People say small trail events are friendlier than big city road races. Do you think so?"
               },
               {
                 "speaker": "man",
-                "text": "Oh, definitely! We both know how stressful crowded city races can feel when everyone is pushing for a fast time. At trail events, people actually chat at the water stations. Still, I find it annoying when race organisers only put tiny paper arrows on trees. Last month I took a wrong turn and ran an extra two kilometres!"
+                "text": "Oh, definitely! At trail events, people actually chat at the water stations. Still, I find it annoying when race organisers only put tiny paper arrows on trees. Last month I took a wrong turn and ran an extra two kilometres!"
               },
               {
                 "speaker": "woman",
-                "text": "Really? I actually enjoy looking out for the little arrows — it feels a bit like a treasure hunt, and I don't mind getting slightly lost on a nice morning. What bothers me more is people checking their phone fitness apps every two minutes instead of looking at the hills."
+                "text": "Really? I don't agree that road races are less friendly. People cheer for everyone in the city too. Anyway, I actually enjoy looking out for the little arrows. It feels a bit like a treasure hunt, and I don't mind getting lost on a nice morning. What bothers me more is people checking their phone fitness apps every two minutes instead of looking at the hills."
               },
               {
                 "speaker": "man",
-                "text": "Hmm, I use a GPS watch myself to check my pace on steep climbs, so I find tracking apps quite useful — I thought every runner, man or woman, liked checking their stats. That said, I agree with you about one thing: local councils really need to repair the wooden steps on popular public trails before winter."
+                "text": "You're right about the phones, though. We both know it spoils the run when people look at screens instead of the hills. And another thing: local councils really need to repair the wooden steps on popular public trails before winter."
               },
               {
                 "speaker": "woman",
@@ -1349,8 +1349,8 @@
                 "The woman",
                 "Both"
               ],
-              "answer": 2,
-              "explanation": "The woman says forest events are much friendlier than city races, and the man agrees ('Oh, definitely! We both know how stressful crowded city races can feel')."
+              "answer": 0,
+              "explanation": "The man says people chat at trail events, but the woman thinks road races are just as friendly."
             },
             {
               "id": "l3-2",
@@ -1371,8 +1371,8 @@
                 "The woman",
                 "Both"
               ],
-              "answer": 1,
-              "explanation": "The woman says it bothers her when people check fitness apps every two minutes instead of looking at the hills, while the man uses a GPS watch and finds tracking useful."
+              "answer": 2,
+              "explanation": "The woman dislikes runners checking phone apps, and the man agrees that it spoils the run."
             },
             {
               "id": "l3-4",
@@ -1427,7 +1427,7 @@
               },
               {
                 "speaker": "lucas",
-                "text": "When the town council asked my team to design a new three-kilometre fitness trail in Oakwood Park, most visitors assumed we would pour a wide concrete path right through the middle of the woods. That is usually the cheapest option to maintain. However, concrete changes how rainwater drains and damages tree roots, so we chose crushed gravel instead, following old footpaths that were already there. That way, runners get a firm surface without harming the woodland. I expected the Saturday running clubs to use the loop right away, and they certainly did. What really surprised me, though, was seeing so many office workers from nearby streets walking the trail in their trainers during lunch breaks. Even better, local dog walkers have started helping us clear fallen branches after windy nights. Seeing different groups share one natural space politely has been the best result of the whole project."
+                "text": "The town council asked my team to design a new three-kilometre fitness trail in Oakwood Park. Most visitors thought we would build a wide concrete path right through the middle of the woods. That is usually the cheapest option to maintain. However, concrete changes how rainwater drains and damages tree roots, so we chose crushed gravel instead, following old footpaths that were already there. That way, runners get a firm surface without harming the woodland. I expected the Saturday running clubs to use the loop right away, and they certainly did. What really surprised me, though, was seeing so many office workers from nearby streets walking the trail in their trainers during lunch breaks. Even better, local dog walkers have started helping us clear fallen branches after windy nights. Seeing different groups share one natural space politely has been the best result of the whole project."
               },
               {
                 "speaker": "host",
@@ -1435,7 +1435,7 @@
               },
               {
                 "speaker": "holly",
-                "text": "Two summers ago, I twisted my ankle badly on a rocky hill path and could not run for four months. When the doctor finally said I could start moving outdoors again, I imagined I would be back to running ten kilometres within a couple of weeks. In reality, rebuilding my confidence was much harder than rebuilding my fitness. Every small stone on the path made me nervous about falling again. What helped me most wasn't buying stronger ankle supports or following a strict training chart — it was joining a slow beginner group where nobody cared about speed. Walking the steep bits together and chatting took my mind off my foot. Whenever friends ask how to recover from a sports injury, I tell them not to rush back to their old distances too soon. Start with short, flat routes on dry days, celebrate small steps, and give your body plenty of time to trust the trail again."
+                "text": "Two summers ago, I twisted my ankle badly on a rocky hill path and could not run for four months. Finally the doctor said I could start exercising outdoors again. I thought I would be running ten kilometres again within two weeks. In reality, rebuilding my confidence was much harder than rebuilding my fitness. Every small stone on the path made me nervous about falling again. What helped me most wasn't buying stronger ankle supports or following a strict training plan. It was joining a slow beginner group where nobody cared about speed. Walking the steep bits together and chatting took my mind off my foot. Whenever friends ask how to recover from a sports injury, I tell them not to rush back to their old distances too soon. Start with short, flat routes on dry days, celebrate small steps, and give your body plenty of time to trust the trail again."
               }
             ]
           },

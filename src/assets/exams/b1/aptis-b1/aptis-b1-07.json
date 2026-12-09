@@ -19,77 +19,77 @@
           "type": "multiple-choice-cloze",
           "title": "Sentence comprehension: Stargazing trip note",
           "instructions": "Read the short email from a friend. Choose the best word for each gap (1-5).",
-          "passage": "Hi Hugo,\n\nI just got back from the weekend stargazing trip on the coast, and the sky was amazing. Although the weather forecast had warned us about heavy clouds, the wind blew them [1] just before midnight. Our group leader, Sonia, had reminded everyone to [2] warm layers and a red-light torch so our eyes could adjust to the dark. We spotted Jupiter and its bright moons through her telescope, [3] was the first time I had ever seen another planet so clearly. I even managed to take a sharp photo of the Milky Way, [4] though I only used a basic tripod. Let me know if you are free next Saturday to come [5] on our next evening walk!\n\nBest,\nFreya",
+          "passage": "Hi Hugo,\n\nI just got back from the weekend stargazing trip on the coast. The forecast said it would be [1], but the clouds went away just before midnight. It was very cold, so I was glad I had my [2] coat. We looked at Jupiter through Sonia's telescope. It was the first time I had seen a planet so [3]! I also took a photo of the Milky Way. It isn't perfect, but I'm quite [4] of it. The best thing was that there were no [5] lights near the beach, so we could see thousands of stars. Are you free next Saturday? You should come too!\n\nBest,\nFreya",
           "questions": [
             {
               "id": "r1-1",
               "prompt": "Gap 1",
               "options": [
-                "over",
-                "down",
-                "away"
-              ],
-              "answer": 2,
-              "tags": [
-                "phrasal-verbs"
-              ],
-              "explanation": "'Blew them away' is the phrasal verb meaning the wind cleared the clouds from the sky."
-            },
-            {
-              "id": "r1-2",
-              "prompt": "Gap 2",
-              "options": [
-                "wear",
-                "dress",
-                "put"
+                "cloudy",
+                "sunny",
+                "dry"
               ],
               "answer": 0,
               "tags": [
                 "word-choice"
               ],
-              "explanation": "'Wear warm layers' is the natural verb + noun combination here; 'dress' does not take clothes as a direct object, and 'put' needs 'on'."
+              "explanation": "'But the clouds went away' shows a contrast with the forecast, so it said it would be 'cloudy'; a sunny or dry forecast gives no contrast."
+            },
+            {
+              "id": "r1-2",
+              "prompt": "Gap 2",
+              "options": [
+                "light",
+                "thick",
+                "short"
+              ],
+              "answer": 1,
+              "tags": [
+                "word-choice"
+              ],
+              "explanation": "It was very cold, so Freya was glad to have a 'thick' coat; a light or short coat would not keep her warm."
             },
             {
               "id": "r1-3",
               "prompt": "Gap 3",
               "options": [
-                "what",
-                "which",
-                "that"
+                "quickly",
+                "clearly",
+                "loudly"
               ],
               "answer": 1,
               "tags": [
-                "relative-clauses"
+                "word-choice"
               ],
-              "explanation": "'Which' introduces a non-defining relative clause after a comma referring back to the whole event."
+              "explanation": "You see something 'clearly' through a telescope; 'quickly' and 'loudly' do not describe how you see a planet."
             },
             {
               "id": "r1-4",
               "prompt": "Gap 4",
               "options": [
-                "even",
-                "despite",
-                "although"
+                "proud",
+                "afraid",
+                "tired"
               ],
               "answer": 0,
               "tags": [
-                "linking-words"
+                "fixed-phrases"
               ],
-              "explanation": "'Even though' is a conjunction meaning 'despite the fact that'; 'despite' and 'although' cannot precede 'though'."
+              "explanation": "'Proud of' means happy with something you did; the photo is not perfect but Freya likes it. 'Afraid of' and 'tired of' do not fit."
             },
             {
               "id": "r1-5",
               "prompt": "Gap 5",
               "options": [
-                "around",
-                "along",
-                "across"
+                "bright",
+                "dark",
+                "quiet"
               ],
-              "answer": 1,
+              "answer": 0,
               "tags": [
-                "phrasal-verbs"
+                "word-choice"
               ],
-              "explanation": "'Come along' means to join someone on an activity or trip."
+              "explanation": "They could see thousands of stars because there were no 'bright' lights; dark lights are not possible, and lights are not quiet or loud."
             }
           ]
         },
@@ -99,7 +99,7 @@
           "type": "gapped-text",
           "title": "Text cohesion: First night with binoculars",
           "instructions": "The first sentence of the text is in the right place. Put the five sentences (A-E) into the correct order (gaps 1-5) to make a clear story.",
-          "passage": "Last Friday evening, I carried a pair of ordinary binoculars and a folding chair into my back garden to try stargazing for the first time. [1] [2] [3] [4] [5]",
+          "passage": "Last Friday evening, I took some ordinary binoculars and a folding chair into my back garden. I wanted to try stargazing for the first time. [1] [2] [3] [4] [5]",
           "sentences": [
             "Once my eyes had grown used to the darkness, I pointed the binoculars towards the bright half-moon rising above the trees.",
             "To help with that problem, I rested my elbows firmly on the wooden arms of my chair until the picture became completely still.",
@@ -150,12 +150,12 @@
             {
               "id": "B",
               "title": "Hugo",
-              "text": "I live near the middle of a busy city, where orange streetlamps hide all but the brightest stars. Because of that light pollution, I usually drive forty minutes into the hills on clear weekends to see the Milky Way properly. It is frustrating to spend petrol and time travelling, so I joined a local campaign asking the council to fit downward-facing covers on new streetlamps."
+              "text": "I live near the middle of a busy city, where orange streetlamps hide all but the brightest stars. Because of that light pollution, I usually drive forty minutes into the hills on clear weekends to see the Milky Way properly. It is annoying to spend money and time travelling. So I joined a local group that wants the council to make new street lights point down."
             },
             {
               "id": "C",
               "title": "Sonia",
-              "text": "I used to stare at sky apps on my phone while standing in the garden, yet the bright screen kept spoiling my night vision. Now I leave my phone in my pocket and sketch the shape of the moon and nearby stars in a paper notebook with a pencil. Drawing slowly forces me to notice small details I would normally miss, even if my sketches never look like professional photographs."
+              "text": "I used to look at sky apps on my phone in the garden. But the bright screen made it hard to see in the dark. Now I leave my phone in my pocket. I draw the moon and nearby stars in a paper notebook with a pencil. Drawing slowly forces me to notice small details I would normally miss, even if my sketches never look like professional photographs."
             },
             {
               "id": "D",
@@ -240,7 +240,7 @@
                 "D"
               ],
               "answer": 1,
-              "explanation": "Hugo joined a local campaign asking the council to fit downward-facing covers on new streetlamps."
+              "explanation": "Hugo joined a local group that wants the council to make new street lights point down."
             },
             {
               "id": "r3-5",
@@ -289,7 +289,7 @@
           "paragraphs": [
             {
               "id": "1",
-              "text": "For thousands of years, watching the stars was part of ordinary life rather than a specialist science. Farmers checked seasonal star patterns to decide when to plant crops, while sailors used bright northern stars to steer wooden boats safely across open water. Because there were no electric streetlamps, every village enjoyed a dark canopy overhead every clear night. Families sitting outside after sunset knew the names of major star groups just as well as they knew local hills and rivers."
+              "text": "For thousands of years, watching the stars was part of ordinary life rather than a specialist science. Farmers looked at the stars to decide when to plant their crops. Sailors used bright stars to guide their boats safely across the sea. Because there were no electric streetlamps, every village enjoyed a dark canopy overhead every clear night. Families sitting outside after sunset knew the names of major star groups just as well as they knew local hills and rivers."
             },
             {
               "id": "2",
@@ -297,23 +297,23 @@
             },
             {
               "id": "3",
-              "text": "Even under city lights, however, beginner skywatchers can still spot plenty of interesting sights from a balcony or small garden. The moon looks dramatic through simple binoculars because shadows along its edge make craters stand out clearly. Bright planets such as Venus, Jupiter, and Mars easily shine through city haze, and their slow movement from week to week against the background stars is easy to follow without expensive gear."
+              "text": "Even under city lights, however, beginner skywatchers can still spot plenty of interesting sights from a balcony or small garden. The moon looks dramatic through simple binoculars because shadows along its edge make craters stand out clearly. Bright planets such as Venus, Jupiter and Mars are easy to see, even in a city. Their slow movement from week to week is easy to follow without expensive equipment."
             },
             {
               "id": "4",
-              "text": "Modern smartphones have also changed how newcomers find their way around the heavens. Free star-chart apps use a phone's compass so that pointing the screen upward instantly labels whatever star or planet sits in front of you. While experienced observers warn against staring at bright screens for too long, most apps now include a red-light mode that protects night vision while helping beginners locate unfamiliar star patterns."
+              "text": "Modern smartphones have also changed how newcomers find their way around the heavens. Free star apps are easy to use. You point your phone at the sky, and the app shows the name of the star or planet in front of you. Experienced stargazers say you should not look at bright screens for too long. However, most apps now have a red-light setting. It protects your eyes in the dark and helps beginners find new star patterns."
             },
             {
               "id": "5",
-              "text": "Amateur astronomers do far more than simply admire pretty views; many contribute useful measurements to professional researchers. Backyard volunteers regularly time when distant stars briefly dim as an asteroid passes in front of them, or report sudden bright spots on Jupiter's clouds. Because professional observatories have tight schedules and cannot watch every corner of the sky at once, thousands of patient hobbyists provide an essential extra pair of eyes."
+              "text": "Amateur astronomers do far more than simply admire pretty views; many contribute useful measurements to professional researchers. Volunteers in their gardens watch for stars that go dark for a moment when a space rock passes in front of them. They also report new bright spots on Jupiter. Professional observatories are very busy and cannot watch every part of the sky at once. So thousands of patient amateurs give them a very useful extra pair of eyes."
             },
             {
               "id": "6",
-              "text": "To protect the remaining dark areas of the countryside, many rural parks and islands have applied to become official dark-sky reserves. Local councils in these regions replace upward-pointing floodlights with warm, shielded lamps that shine only onto paths and roads where people actually walk. As a result, visitors travel to these quiet villages especially for night-sky holidays, bringing welcome income to small guesthouses and cafés during winter months."
+              "text": "To protect the remaining dark areas of the countryside, many rural parks and islands have applied to become official dark-sky reserves. Local councils in these regions replace upward-pointing floodlights with warm, shielded lamps that shine only onto paths and roads where people actually walk. As a result, visitors travel to these quiet villages for night-sky holidays. They bring money to small hotels and cafés during the winter months."
             },
             {
               "id": "7",
-              "text": "If you feel curious about starting this hobby yourself, the best first step costs nothing at all. Wrap up warmly, wait twenty minutes away from bright windows so your eyes adjust, and learn three or four easy shapes such as the Big Dipper or Orion. Joining a local astronomy club is another great move, since friendly members are usually happy to let newcomers look through several types of telescopes before buying anything."
+              "text": "If you feel curious about starting this hobby yourself, the best first step costs nothing at all. Wear warm clothes and wait twenty minutes away from bright windows so your eyes get used to the dark. Then learn three or four easy shapes, such as the Big Dipper or Orion. Joining a local astronomy club is another great idea. Friendly members are usually happy to let new people try different telescopes before they buy anything."
             }
           ],
           "headings": [
@@ -322,7 +322,7 @@
             "Protected dark regions help local tourism",
             "What you can still see from a bright town",
             "Building your own wooden telescope at home",
-            "How everyday hobbyists assist real scientists",
+            "How everyday amateurs help real scientists",
             "Why ancient communities watched the sky",
             "Digital tools that guide new stargazers"
           ],
@@ -672,7 +672,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Hi, this is Freya from Clear Sky Observatory. We're calling about tonight's planet talk. We usually begin at eight o'clock, and the telescope viewing starts at nine thirty. Because a thick cloud bank is moving in later, we've brought the talk forward to seven fifteen so everyone can still see Jupiter beforehand."
+                    "text": "Hi, this is Freya from Clear Sky Observatory about tonight's planet talk. We've moved it to seven fifteen, because thick cloud is coming later. Usually the talk begins at eight o'clock, and the telescope viewing is at nine thirty. This way, everyone can still see Jupiter."
                   }
                 ]
               },
@@ -685,7 +685,7 @@
                   "At seven fifteen"
                 ],
                 "answer": 2,
-                "explanation": "Freya says they usually begin at eight and view telescopes at nine thirty, but because of clouds they brought the talk forward to seven fifteen."
+                "explanation": "Freya says the talk will begin at seven fifteen; eight o'clock is the usual time and nine thirty is the telescope viewing."
               }
             },
             {
@@ -712,19 +712,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Are we still watching the meteor shower from the beach tonight, Sonia?"
+                    "text": "Let's watch the meteor shower from the hilltop picnic area tonight, Sonia. It's above the fog."
                   },
                   {
                     "speaker": "s2",
-                    "text": "I checked the forecast, Hugo, and sea fog is rolling in after ten. What about the roof terrace at the library?"
+                    "text": "Good idea, Hugo. Not the beach, then?"
                   },
                   {
                     "speaker": "s1",
-                    "text": "The library locks its roof at nine, unfortunately. Let's drive up to the hilltop picnic area instead — it's above the fog."
+                    "text": "No, sea fog is coming in after ten. And the library roof terrace closes at nine."
                   },
                   {
                     "speaker": "s2",
-                    "text": "Perfect, I'll bring hot tea and blankets."
+                    "text": "Perfect. I'll bring hot tea and blankets."
                   }
                 ]
               },
@@ -737,7 +737,7 @@
                   "On the library roof terrace"
                 ],
                 "answer": 1,
-                "explanation": "The beach has sea fog and the library roof locks at nine, so they decide to drive to the hilltop picnic area."
+                "explanation": "They will go to the hilltop picnic area; the beach will be foggy and the library roof closes early."
               }
             },
             {
@@ -796,19 +796,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Theo, I want to buy a present for my brother who's just started stargazing. Should I get him a folding chair?"
+                    "text": "Theo, I'm going to buy my brother a warm wool hat. He's just started stargazing."
                   },
                   {
                     "speaker": "s2",
-                    "text": "He already owns two camping chairs from his fishing trips, Daisy. What about a beginner's star-map book?"
+                    "text": "Good choice, Daisy. He's always complaining about cold ears. What about a folding chair?"
                   },
                   {
                     "speaker": "s1",
-                    "text": "Good idea, though he mentioned he already downloaded a sky app. Actually, a warm wool hat would be really practical for cold nights."
+                    "text": "He already has two camping chairs."
                   },
                   {
                     "speaker": "s2",
-                    "text": "True! He's always complaining about freezing ears."
+                    "text": "And a star-map book? Oh, he's got a sky app on his phone, hasn't he? So the hat it is."
                   }
                 ]
               },
@@ -821,7 +821,7 @@
                   "A star-map book"
                 ],
                 "answer": 0,
-                "explanation": "Daisy's brother already has camping chairs and a sky app, so she decides to buy him a warm wool hat."
+                "explanation": "Daisy will buy a wool hat; her brother already has chairs and uses an app instead of a star-map book."
               }
             },
             {
@@ -840,7 +840,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Attention visitors at the City Science Centre. This afternoon's space dome film on Saturn's moons has sold out completely. However, extra seats have just opened for the five o'clock show about Mars, and our free solar-telescope viewing on the terrace continues until four thirty."
+                    "text": "Attention visitors at the City Science Centre. This afternoon's space dome film on Saturn's moons has sold out completely. However, there are now extra seats for the five o'clock show about Mars. And our free sun telescope on the terrace is open until four thirty."
                   }
                 ]
               },
@@ -880,19 +880,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Maya, did you manage to pack the club telescope box for tonight's school visit?"
+                    "text": "Maya, is the club telescope box ready for tonight's school visit?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Yes, Neil! I put the metal tripod in the boot and checked that the three glass lenses are wrapped safely in foam."
+                    "text": "Almost, Neil. I still need the spare battery pack. It's charging in the office."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Great, what about the spare battery pack for the motor?"
+                    "text": "And the tripod and the lenses?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Oh, it's still plugged into the wall socket in the office! Let me grab it right now."
+                    "text": "The metal tripod is in the car, and the glass lenses are wrapped safely in the box."
                   }
                 ]
               },
@@ -905,7 +905,7 @@
                   "The spare battery pack"
                 ],
                 "answer": 2,
-                "explanation": "Maya already packed the tripod and glass lenses, but the spare battery pack is still plugged in inside the office."
+                "explanation": "Maya still needs to collect the spare battery pack; the tripod and the lenses are already packed."
               }
             },
             {
@@ -964,19 +964,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "How was the eclipse photography talk at the town hall last night, Ibrahim? Was the speaker hard to follow?"
+                    "text": "How was the photography talk at the town hall last night, Ibrahim?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Not at all, Freya — she explained camera settings really clearly, and her moon photos were stunning."
+                    "text": "Good, but the hall was freezing. The heating was broken, so we all kept our coats on."
                   },
                   {
                     "speaker": "s1",
-                    "text": "So you enjoyed the whole evening?"
+                    "text": "Was the speaker hard to follow?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Mostly, yes, though the heating was broken in the hall and everyone sat there shivering in their coats."
+                    "text": "No, she explained things very clearly, and her photos of the moon were beautiful."
                   }
                 ]
               },
@@ -989,7 +989,7 @@
                   "The hall was too cold"
                 ],
                 "answer": 2,
-                "explanation": "Ibrahim says the speaker was clear and her photos were stunning, but the heating was broken and everyone was shivering."
+                "explanation": "Ibrahim says the hall was too cold; the speaker was clear and the photos were good."
               }
             },
             {
@@ -1048,19 +1048,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Carmen, your night-sky photos look much sharper this month! Did you buy a new camera lens?"
+                    "text": "Carmen, your night-sky photos look much sharper this month! What did you do?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I almost did, Theo, though good lenses cost a fortune. My cousin offered to edit my old pictures on his laptop too."
+                    "text": "I borrowed a heavy tripod from the club, so the camera doesn't shake any more."
                   },
                   {
                     "speaker": "s1",
-                    "text": "So what changed?"
+                    "text": "So you didn't buy a new lens?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "I simply borrowed a heavy tripod from the club, so the camera stopped shaking during long shots."
+                    "text": "No, they cost a fortune. And my cousin offered to edit my pictures, but I said no."
                   }
                 ]
               },
@@ -1073,7 +1073,7 @@
                   "Her cousin edited her pictures"
                 ],
                 "answer": 1,
-                "explanation": "Carmen did not buy a new lens or use her cousin's editing; she borrowed a heavy tripod from the club."
+                "explanation": "Carmen used a borrowed tripod; she did not buy a lens and her cousin did not edit the pictures."
               }
             },
             {
@@ -1132,19 +1132,19 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Ross, are we meeting on Tuesday or Wednesday to prepare the club's star posters?"
+                    "text": "Ross, when shall we meet to make the club's star posters?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Tuesday doesn't work for me, Maya — I've got a late dentist appointment. How about Wednesday evening?"
+                    "text": "Thursday afternoon is completely free for me, Maya. Let's do that."
                   },
                   {
                     "speaker": "s1",
-                    "text": "Oh, the community centre is booked for choir practice on Wednesday. Could we do Thursday afternoon instead?"
+                    "text": "OK. Tuesday is no good for you, is it?"
                   },
                   {
                     "speaker": "s2",
-                    "text": "Thursday afternoon is completely free for me. Let's put that in the calendar."
+                    "text": "No, I'm at the dentist on Tuesday. And on Wednesday evening the room is booked for choir practice."
                   }
                 ]
               },
@@ -1157,7 +1157,7 @@
                   "On Tuesday"
                 ],
                 "answer": 0,
-                "explanation": "Ross is busy on Tuesday and the centre is booked on Wednesday, so they agree on Thursday afternoon."
+                "explanation": "They will meet on Thursday afternoon; Ross has the dentist on Tuesday and the room is booked on Wednesday."
               }
             },
             {
@@ -1176,7 +1176,7 @@
                 "turns": [
                   {
                     "speaker": "s1",
-                    "text": "Before we close the observatory tonight, please place any borrowed star charts back in the blue box beside the door. You can keep the printed beginners' leaflet to take home, and don't worry about folding the outdoor chairs — our volunteers will pack those away."
+                    "text": "Before we close the observatory tonight, please place any borrowed star charts back in the blue box beside the door. You can keep the beginners' leaflet to take home. And don't worry about folding the outdoor chairs. Our volunteers will put those away."
                   }
                 ]
               },
@@ -1321,11 +1321,11 @@
               },
               {
                 "speaker": "man",
-                "text": "Oh, we both know binoculars are much easier to carry and point! Still, I can see why she wants a real telescope — you can't actually see Saturn's rings through standard binoculars, and seeing a planet clearly is what hooks people."
+                "text": "Oh, we both know binoculars are much easier to carry and point! Still, I can see why she wants a real telescope. You can't see Saturn's rings through normal binoculars, and seeing a planet clearly is what makes people love it."
               },
               {
                 "speaker": "woman",
-                "text": "Maybe, though heavy telescopes often end up gathering dust in a cupboard because they take too long to set up. What I really think new learners should do is visit a local club first before spending any money."
+                "text": "Maybe. But I'm a woman who bought one too early. Heavy telescopes often stay in a cupboard, because they take too long to set up. What I really think new learners should do is visit a local club first before spending any money."
               },
               {
                 "speaker": "man",
@@ -1358,7 +1358,7 @@
                 "Both"
               ],
               "answer": 0,
-              "explanation": "The man says seeing a planet's rings clearly through a real telescope is what hooks new learners."
+              "explanation": "The man says seeing a planet's rings clearly through a real telescope is what makes new learners love it."
             },
             {
               "id": "l3-3",
@@ -1424,7 +1424,7 @@
               },
               {
                 "speaker": "freya",
-                "text": "When I first suggested holding winter stargazing evenings on our school playing field, colleagues warned me that teenagers would get bored standing outside in the cold. To be honest, the weather is still our biggest headache — twice this term we had to cancel at short notice because thick clouds rolled in. Yet whenever the sky stays clear, the students are completely amazed. What really surprised me wasn't their excitement over seeing the moon through a telescope; it was how many quiet students who rarely speak in daytime science lessons started asking thoughtful questions about distance and time. If any teacher wants to try a similar event, my main tip is to invite parents to bring hot drinks and keep the session under an hour so nobody gets too cold."
+                "text": "I first suggested winter stargazing evenings on our school sports field. Other teachers warned me that teenagers would get bored standing outside in the cold. To be honest, the weather is still our biggest problem. Twice this term we had to cancel at the last minute because of thick clouds. Yet whenever the sky stays clear, the students are completely amazed. What really surprised me wasn't their excitement about the moon. It was the quiet students, who hardly ever speak in science lessons. They started asking clever questions about distance and time. If other teachers want to try a similar event, my main tip is to ask parents to bring hot drinks. Also, keep it under an hour so nobody gets too cold."
               },
               {
                 "speaker": "host",
@@ -1432,7 +1432,7 @@
               },
               {
                 "speaker": "ross",
-                "text": "People often think creating a dark-sky park means turning off every single streetlamp and leaving villages in total darkness. In fact, our goal isn't darkness for its own sake — it's simply pointing lights downward where people walk instead of wasting electricity shining into the clouds. Over the past three years, we worked with local shop owners to fit simple metal covers over bright outdoor signs. At first, a few café owners worried that dimmer streets might put off evening customers. Actually, the opposite happened: winter weekend bookings rose because visitors now drive here especially to see the Milky Way. Looking ahead, we hope to train twenty local teenagers as sky guides so they can lead summer walks for tourists."
+                "text": "People often think creating a dark-sky park means turning off every single streetlamp and leaving villages in total darkness. In fact, we don't want the town to be dark. We just want lights to point down where people walk, instead of wasting electricity on the clouds. Over the past three years, we worked with local shop owners to fit simple metal covers over bright outdoor signs. At first, a few café owners worried that dimmer streets might put off evening customers. Actually, the opposite happened: winter weekend bookings rose because visitors now drive here especially to see the Milky Way. Looking ahead, we hope to train twenty local teenagers as sky guides so they can lead summer walks for tourists."
               }
             ]
           },
