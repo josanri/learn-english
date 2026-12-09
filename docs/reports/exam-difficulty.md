@@ -15,198 +15,192 @@ These are rough signals for review, not a CEFR level. An outlier is an exam to r
 
 | Measure | Reading | Listening |
 | --- | --- | --- |
-| Words | 926.8 (481 to 1270) | 1828.5 (1247 to 2277) |
-| Words per sentence | 11.7 (9.3 to 17.1) | 9.3 (7.5 to 14.8) |
-| Reading ease | 82.1 (64.3 to 91.4) | 89.6 (68.4 to 95.7) |
-| % not in the B1 list | 6.9 (3.9 to 17.5) | 5.3 (3.2 to 15.1) |
+| Words | 926.2 (481 to 1270) | 1821.9 (1247 to 2277) |
+| Words per sentence | 11.5 (9.3 to 14.1) | 9.1 (7.5 to 12.2) |
+| Reading ease | 82.6 (70 to 91.4) | 90.0 (73.1 to 95.7) |
+| % not in the B1 list | 6.8 (3.9 to 14.5) | 5.2 (3.2 to 13.6) |
 
 ## Outliers (more than two standard deviations from the mean)
 
-- aptis-b1-01 (Pottery, ceramics and handmade crafts): reading words per sentence 16.6, harder than the others (z +2.9)
-- aptis-b1-02 (Urban community gardening and fresh vegetables): reading words per sentence 16.8, harder than the others (z +3.1)
-- aptis-b1-03 (Train journeys and slow weekend trips): reading words per sentence 16.7, harder than the others (z +3)
-- aptis-b1-04 (Trail running and outdoor fitness): reading words per sentence 15.7, harder than the others (z +2.4)
-- aptis-b1-05 (Urban wildlife and birdwatching): reading words per sentence 15.8, harder than the others (z +2.5)
-- aptis-b1-06 (Live acoustic music and vinyl records): reading words per sentence 17.1, harder than the others (z +3.2)
-- aptis-b1-07 (Everyday astronomy and stargazing): reading words per sentence 17.1, harder than the others (z +3.2)
-- aptis-b1-08 (City cycling and bike maintenance): reading words per sentence 16.1, harder than the others (z +2.6)
-- aptis-b1-09 (Furniture restoration and upcycling): reading words per sentence 15.6, harder than the others (z +2.3)
-- aptis-b1-10 (Local history walks and archives): reading words per sentence 16.1, harder than the others (z +2.6)
-- aptis-b1-01 (Pottery, ceramics and handmade crafts): reading reading ease 70.4, harder than the others (z -2.3)
-- aptis-b1-03 (Train journeys and slow weekend trips): reading reading ease 71.6, harder than the others (z -2.1)
-- aptis-b1-05 (Urban wildlife and birdwatching): reading reading ease 68.5, harder than the others (z -2.7)
-- aptis-b1-06 (Live acoustic music and vinyl records): reading reading ease 66.4, harder than the others (z -3.1)
-- aptis-b1-07 (Everyday astronomy and stargazing): reading reading ease 69.5, harder than the others (z -2.5)
-- aptis-b1-08 (City cycling and bike maintenance): reading reading ease 69.4, harder than the others (z -2.5)
-- aptis-b1-09 (Furniture restoration and upcycling): reading reading ease 64.3, harder than the others (z -3.5)
-- aptis-b1-10 (Local history walks and archives): reading reading ease 65.4, harder than the others (z -3.3)
-- aptis-b1-02 (Urban community gardening and fresh vegetables): reading % words not in the B1 list 11.9, harder than the others (z +2.4)
-- aptis-b1-06 (Live acoustic music and vinyl records): reading % words not in the B1 list 13.2, harder than the others (z +3)
-- aptis-b1-09 (Furniture restoration and upcycling): reading % words not in the B1 list 17.5, harder than the others (z +5.1)
-- aptis-b1-10 (Local history walks and archives): reading % words not in the B1 list 12.6, harder than the others (z +2.8)
-- aptis-b1-01 (Pottery, ceramics and handmade crafts): listening words per sentence 13.1, harder than the others (z +2.3)
-- aptis-b1-02 (Urban community gardening and fresh vegetables): listening words per sentence 13.7, harder than the others (z +2.7)
-- aptis-b1-03 (Train journeys and slow weekend trips): listening words per sentence 14.5, harder than the others (z +3.2)
-- aptis-b1-04 (Trail running and outdoor fitness): listening words per sentence 13.7, harder than the others (z +2.7)
-- aptis-b1-05 (Urban wildlife and birdwatching): listening words per sentence 14.3, harder than the others (z +3)
-- aptis-b1-06 (Live acoustic music and vinyl records): listening words per sentence 14.1, harder than the others (z +2.9)
-- aptis-b1-07 (Everyday astronomy and stargazing): listening words per sentence 14.2, harder than the others (z +3)
-- aptis-b1-08 (City cycling and bike maintenance): listening words per sentence 14.1, harder than the others (z +2.9)
-- aptis-b1-09 (Furniture restoration and upcycling): listening words per sentence 14.8, harder than the others (z +3.3)
-- aptis-b1-10 (Local history walks and archives): listening words per sentence 14.4, harder than the others (z +3.1)
-- aptis-b1-01 (Pottery, ceramics and handmade crafts): listening reading ease 72.2, harder than the others (z -2.8)
-- aptis-b1-02 (Urban community gardening and fresh vegetables): listening reading ease 69.9, harder than the others (z -3.2)
-- aptis-b1-03 (Train journeys and slow weekend trips): listening reading ease 70.4, harder than the others (z -3.1)
-- aptis-b1-04 (Trail running and outdoor fitness): listening reading ease 75.2, harder than the others (z -2.3)
-- aptis-b1-05 (Urban wildlife and birdwatching): listening reading ease 73.2, harder than the others (z -2.6)
-- aptis-b1-06 (Live acoustic music and vinyl records): listening reading ease 70, harder than the others (z -3.1)
-- aptis-b1-07 (Everyday astronomy and stargazing): listening reading ease 68.4, harder than the others (z -3.4)
-- aptis-b1-08 (City cycling and bike maintenance): listening reading ease 72.5, harder than the others (z -2.7)
-- aptis-b1-09 (Furniture restoration and upcycling): listening reading ease 69.6, harder than the others (z -3.2)
-- aptis-b1-10 (Local history walks and archives): listening reading ease 70.5, harder than the others (z -3.1)
-- aptis-b1-01 (Pottery, ceramics and handmade crafts): listening % words not in the B1 list 10.1, harder than the others (z +2.4)
-- aptis-b1-02 (Urban community gardening and fresh vegetables): listening % words not in the B1 list 12.1, harder than the others (z +3.4)
-- aptis-b1-03 (Train journeys and slow weekend trips): listening % words not in the B1 list 11, harder than the others (z +2.9)
-- aptis-b1-04 (Trail running and outdoor fitness): listening % words not in the B1 list 9.4, harder than the others (z +2.1)
-- aptis-b1-05 (Urban wildlife and birdwatching): listening % words not in the B1 list 10.5, harder than the others (z +2.6)
-- aptis-b1-06 (Live acoustic music and vinyl records): listening % words not in the B1 list 12.4, harder than the others (z +3.6)
-- aptis-b1-07 (Everyday astronomy and stargazing): listening % words not in the B1 list 9.7, harder than the others (z +2.2)
-- aptis-b1-08 (City cycling and bike maintenance): listening % words not in the B1 list 10.3, harder than the others (z +2.5)
-- aptis-b1-09 (Furniture restoration and upcycling): listening % words not in the B1 list 15.1, harder than the others (z +5)
+- aptis-b1-01 (Pottery, ceramics and handmade crafts): reading words per sentence 13.9, harder than the others (z +2.3)
+- aptis-b1-02 (Urban community gardening and fresh vegetables): reading words per sentence 14, harder than the others (z +2.4)
+- aptis-b1-04 (Trail running and outdoor fitness): reading words per sentence 14.1, harder than the others (z +2.5)
+- aptis-b1-05 (Urban wildlife and birdwatching): reading words per sentence 13.8, harder than the others (z +2.2)
+- aptis-b1-08 (City cycling and bike maintenance): reading words per sentence 13.8, harder than the others (z +2.2)
+- aptis-b1-09 (Furniture restoration and upcycling): reading words per sentence 14, harder than the others (z +2.4)
+- aptis-b1-10 (Local history walks and archives): reading words per sentence 14, harder than the others (z +2.4)
+- aptis-b1-11 (Learning a new language as an adult): reading words per sentence 13.8, harder than the others (z +2.2)
+- aptis-b1-05 (Urban wildlife and birdwatching): reading reading ease 73.1, harder than the others (z -2.4)
+- aptis-b1-06 (Live acoustic music and vinyl records): reading reading ease 74.3, harder than the others (z -2.1)
+- aptis-b1-08 (City cycling and bike maintenance): reading reading ease 74, harder than the others (z -2.2)
+- aptis-b1-09 (Furniture restoration and upcycling): reading reading ease 70, harder than the others (z -3.2)
+- aptis-b1-10 (Local history walks and archives): reading reading ease 73.6, harder than the others (z -2.3)
+- cambridge-pet-96 (DIY and Home Repairs): reading reading ease 91.4, easier than the others (z +2.2)
+- aptis-b1-02 (Urban community gardening and fresh vegetables): reading % words not in the B1 list 11.7, harder than the others (z +2.9)
+- aptis-b1-06 (Live acoustic music and vinyl records): reading % words not in the B1 list 10.7, harder than the others (z +2.3)
+- aptis-b1-09 (Furniture restoration and upcycling): reading % words not in the B1 list 14.5, harder than the others (z +4.6)
+- aptis-b1-01 (Pottery, ceramics and handmade crafts): listening words per sentence 11.7, harder than the others (z +2.4)
+- aptis-b1-02 (Urban community gardening and fresh vegetables): listening words per sentence 11.8, harder than the others (z +2.5)
+- aptis-b1-03 (Train journeys and slow weekend trips): listening words per sentence 11.5, harder than the others (z +2.3)
+- aptis-b1-04 (Trail running and outdoor fitness): listening words per sentence 11.5, harder than the others (z +2.3)
+- aptis-b1-05 (Urban wildlife and birdwatching): listening words per sentence 12.2, harder than the others (z +2.9)
+- aptis-b1-06 (Live acoustic music and vinyl records): listening words per sentence 11.9, harder than the others (z +2.6)
+- aptis-b1-07 (Everyday astronomy and stargazing): listening words per sentence 11.5, harder than the others (z +2.3)
+- aptis-b1-08 (City cycling and bike maintenance): listening words per sentence 11.5, harder than the others (z +2.3)
+- aptis-b1-10 (Local history walks and archives): listening words per sentence 12, harder than the others (z +2.7)
+- aptis-b1-11 (Learning a new language as an adult): listening words per sentence 11.7, harder than the others (z +2.4)
+- aptis-b1-01 (Pottery, ceramics and handmade crafts): listening reading ease 76.7, harder than the others (z -2.6)
+- aptis-b1-02 (Urban community gardening and fresh vegetables): listening reading ease 74, harder than the others (z -3.1)
+- aptis-b1-03 (Train journeys and slow weekend trips): listening reading ease 76.8, harder than the others (z -2.6)
+- aptis-b1-04 (Trail running and outdoor fitness): listening reading ease 77.3, harder than the others (z -2.5)
+- aptis-b1-05 (Urban wildlife and birdwatching): listening reading ease 76.4, harder than the others (z -2.7)
+- aptis-b1-06 (Live acoustic music and vinyl records): listening reading ease 73.1, harder than the others (z -3.3)
+- aptis-b1-07 (Everyday astronomy and stargazing): listening reading ease 74.7, harder than the others (z -3)
+- aptis-b1-08 (City cycling and bike maintenance): listening reading ease 76.8, harder than the others (z -2.6)
+- aptis-b1-09 (Furniture restoration and upcycling): listening reading ease 75, harder than the others (z -2.9)
+- aptis-b1-10 (Local history walks and archives): listening reading ease 75, harder than the others (z -2.9)
+- aptis-b1-01 (Pottery, ceramics and handmade crafts): listening % words not in the B1 list 9.6, harder than the others (z +2.6)
+- aptis-b1-02 (Urban community gardening and fresh vegetables): listening % words not in the B1 list 11.1, harder than the others (z +3.4)
+- aptis-b1-03 (Train journeys and slow weekend trips): listening % words not in the B1 list 9.7, harder than the others (z +2.6)
+- aptis-b1-04 (Trail running and outdoor fitness): listening % words not in the B1 list 9, harder than the others (z +2.2)
+- aptis-b1-05 (Urban wildlife and birdwatching): listening % words not in the B1 list 10.6, harder than the others (z +3.1)
+- aptis-b1-06 (Live acoustic music and vinyl records): listening % words not in the B1 list 11.1, harder than the others (z +3.4)
+- aptis-b1-08 (City cycling and bike maintenance): listening % words not in the B1 list 8.9, harder than the others (z +2.1)
+- aptis-b1-09 (Furniture restoration and upcycling): listening % words not in the B1 list 13.6, harder than the others (z +4.9)
 
 ## Hardest and easiest exams by score
 
 | Hardest | Score | Easiest | Score |
 | --- | --- | --- | --- |
-| aptis-b1-09 Furniture restoration and upcycling | 3.74 | cambridge-pet-89 Clocks, Time and Punctuality | -0.81 |
-| aptis-b1-06 Live acoustic music and vinyl records | 3.17 | cambridge-pet-27 Books and Reading | -0.73 |
-| aptis-b1-10 Local history walks and archives | 2.8 | cambridge-pet-34 Mountains and Adventure Sports | -0.71 |
-| aptis-b1-02 Urban community gardening and fresh vegetables | 2.79 | cambridge-pet-96 DIY and Home Repairs | -0.68 |
-| aptis-b1-03 Train journeys and slow weekend trips | 2.64 | cambridge-pet-76 Caves and Underground Places | -0.68 |
-| aptis-b1-07 Everyday astronomy and stargazing | 2.61 | cambridge-pet-03 Travel and Discovery | -0.66 |
-| aptis-b1-08 City cycling and bike maintenance | 2.56 | cambridge-pet-91 Maps and Finding Your Way | -0.64 |
-| aptis-b1-05 Urban wildlife and birdwatching | 2.55 | cambridge-pet-47 Lost Property and Everyday Problems | -0.63 |
+| aptis-b1-09 Furniture restoration and upcycling | 3.32 | cambridge-pet-89 Clocks, Time and Punctuality | -0.95 |
+| aptis-b1-02 Urban community gardening and fresh vegetables | 2.72 | cambridge-pet-34 Mountains and Adventure Sports | -0.83 |
+| aptis-b1-06 Live acoustic music and vinyl records | 2.57 | cambridge-pet-27 Books and Reading | -0.83 |
+| aptis-b1-05 Urban wildlife and birdwatching | 2.52 | cambridge-pet-96 DIY and Home Repairs | -0.8 |
+| aptis-b1-10 Local history walks and archives | 2.29 | cambridge-pet-03 Travel and Discovery | -0.78 |
+| aptis-b1-01 Pottery, ceramics and handmade crafts | 2.25 | cambridge-pet-76 Caves and Underground Places | -0.77 |
+| aptis-b1-04 Trail running and outdoor fitness | 2.14 | cambridge-pet-47 Lost Property and Everyday Problems | -0.72 |
+| aptis-b1-08 City cycling and bike maintenance | 2.07 | cambridge-pet-40 The Sea and Boats | -0.72 |
 
 ## Words outside the B1 list used in five or more exams
 
-week (188), also (172), always (167), open (141), children (139), really (128), again (127), problem (126), already (113), ago (111), weekend (106), real (106), under (101), different (100), full (97), weeks (97), café (92), almost (92), happy (90), garden (90), afraid (90), online (85), desk (85), hall (84), call (84), maybe (83), table (75), winter (73), ready (71), red (71), called (68), difficult (65), alone (63), calm (57), air (54), although (52), carefully (52), proud (52), fun (51), afterwards (49)
+week (190), also (174), always (167), open (141), children (139), really (133), again (129), problem (126), already (112), ago (111), weekend (106), real (105), under (101), full (100), different (99), weeks (98), café (93), almost (93), afraid (91), happy (90), garden (90), desk (85), online (84), hall (84), maybe (84), call (83), table (75), winter (73), ready (72), red (71), called (67), difficult (65), alone (63), calm (57), air (54), proud (52), carefully (51), fun (51), afterwards (48), gate (47)
 
 ## All exams
 
 | Exam | R words | R w/s | R ease | R off-list % | L words | L w/s | L ease | L off-list % | Score |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| aptis-b1-01 | 613 | 16.6 | 70.4 | 10.8 | 1561 | 13.1 | 72.2 | 10.1 | 2.44 |
-| aptis-b1-02 | 604 | 16.8 | 71.9 | 11.9 | 1454 | 13.7 | 69.9 | 12.1 | 2.79 |
-| aptis-b1-03 | 601 | 16.7 | 71.6 | 10.3 | 1475 | 14.5 | 70.4 | 11 | 2.64 |
-| aptis-b1-04 | 598 | 15.7 | 71.7 | 10.9 | 1544 | 13.7 | 75.2 | 9.4 | 2.24 |
-| aptis-b1-05 | 583 | 15.8 | 68.5 | 10.8 | 1448 | 14.3 | 73.2 | 10.5 | 2.55 |
-| aptis-b1-06 | 634 | 17.1 | 66.4 | 13.2 | 1427 | 14.1 | 70 | 12.4 | 3.17 |
-| aptis-b1-07 | 597 | 17.1 | 69.5 | 9.7 | 1345 | 14.2 | 68.4 | 9.7 | 2.61 |
-| aptis-b1-08 | 595 | 16.1 | 69.4 | 11.1 | 1400 | 14.1 | 72.5 | 10.3 | 2.56 |
-| aptis-b1-09 | 547 | 15.6 | 64.3 | 17.5 | 1394 | 14.8 | 69.6 | 15.1 | 3.74 |
-| aptis-b1-10 | 578 | 16.1 | 65.4 | 12.6 | 1523 | 14.4 | 70.5 | 9.2 | 2.8 |
-| aptis-b1-11 | 565 | 13.8 | 77.6 | 5.9 | 1515 | 11.7 | 81 | 5.5 | 0.77 |
-| aptis-b1-12 | 561 | 13 | 81.1 | 6.1 | 1383 | 11.2 | 85.7 | 3.8 | 0.27 |
-| aptis-b1-13 | 501 | 12.2 | 85.2 | 4.6 | 1300 | 10.8 | 82.4 | 6 | 0.17 |
-| aptis-b1-14 | 506 | 12.7 | 79 | 6.3 | 1276 | 10.5 | 83.1 | 6.6 | 0.56 |
-| aptis-b1-15 | 481 | 11.7 | 83.9 | 4.4 | 1247 | 10.3 | 83.1 | 5.9 | 0.07 |
-| cambridge-pet-01 | 796 | 10.2 | 75.7 | 6.5 | 1833 | 7.8 | 92.3 | 4.1 | -0.3 |
-| cambridge-pet-02 | 737 | 9.3 | 77.4 | 6.7 | 1726 | 7.6 | 89.8 | 5 | -0.3 |
-| cambridge-pet-03 | 762 | 9.9 | 86 | 5.1 | 1726 | 8.3 | 90.9 | 4.4 | -0.66 |
-| cambridge-pet-04 | 770 | 10.7 | 75.9 | 8.9 | 1782 | 8 | 92.2 | 4.2 | -0.03 |
-| cambridge-pet-05 | 877 | 10.8 | 82.6 | 6.2 | 1733 | 8.4 | 92.7 | 3.5 | -0.48 |
-| cambridge-pet-06 | 1155 | 12.7 | 80.9 | 7.9 | 1711 | 8.1 | 91.9 | 3.8 | -0.09 |
-| cambridge-pet-07 | 1173 | 13.2 | 84.6 | 6.3 | 1724 | 8.1 | 89.8 | 5.8 | -0.06 |
-| cambridge-pet-08 | 1077 | 12.2 | 81.1 | 5.5 | 2006 | 8.4 | 91.1 | 5.4 | -0.15 |
-| cambridge-pet-09 | 1117 | 12.1 | 84.8 | 7 | 2002 | 8.3 | 91.7 | 4.9 | -0.23 |
-| cambridge-pet-10 | 1036 | 11.5 | 80.7 | 8 | 1860 | 8.7 | 92.1 | 4.3 | -0.09 |
-| cambridge-pet-11 | 1094 | 11.8 | 84.1 | 6.8 | 1812 | 8.5 | 92 | 4.7 | -0.26 |
-| cambridge-pet-12 | 1077 | 11.1 | 83.6 | 5.8 | 1860 | 8.7 | 90.3 | 4.9 | -0.31 |
+| aptis-b1-01 | 611 | 13.9 | 75.5 | 9.9 | 1538 | 11.7 | 76.7 | 9.6 | 2.25 |
+| aptis-b1-02 | 586 | 14 | 74.9 | 11.7 | 1418 | 11.8 | 74 | 11.1 | 2.72 |
+| aptis-b1-03 | 580 | 12.3 | 78.3 | 9.1 | 1411 | 11.5 | 76.8 | 9.7 | 1.78 |
+| aptis-b1-04 | 591 | 14.1 | 75.6 | 9.6 | 1411 | 11.5 | 77.3 | 9 | 2.14 |
+| aptis-b1-05 | 578 | 13.8 | 73.1 | 9.8 | 1384 | 12.2 | 76.4 | 10.6 | 2.52 |
+| aptis-b1-06 | 622 | 13.2 | 74.3 | 10.7 | 1312 | 11.9 | 73.1 | 11.1 | 2.57 |
+| aptis-b1-07 | 584 | 13.6 | 76.9 | 8 | 1270 | 11.5 | 74.7 | 8.4 | 1.88 |
+| aptis-b1-08 | 593 | 13.8 | 74 | 8.6 | 1325 | 11.5 | 76.8 | 8.9 | 2.07 |
+| aptis-b1-09 | 558 | 14 | 70 | 14.5 | 1314 | 11.2 | 75 | 13.6 | 3.32 |
+| aptis-b1-10 | 586 | 14 | 73.6 | 9.8 | 1430 | 12 | 75 | 8 | 2.29 |
+| aptis-b1-11 | 565 | 13.8 | 77.6 | 5.9 | 1515 | 11.7 | 81 | 5.5 | 1.22 |
+| aptis-b1-12 | 561 | 13 | 81.1 | 6.1 | 1383 | 11.2 | 85.7 | 3.8 | 0.57 |
+| aptis-b1-13 | 501 | 12.2 | 85.2 | 4.6 | 1300 | 10.8 | 82.4 | 6 | 0.38 |
+| aptis-b1-14 | 506 | 12.7 | 79 | 6.3 | 1276 | 10.5 | 83.1 | 6.6 | 0.88 |
+| aptis-b1-15 | 481 | 11.7 | 83.9 | 4.4 | 1247 | 10.3 | 83.1 | 5.9 | 0.23 |
+| cambridge-pet-01 | 796 | 10.2 | 75.7 | 6.5 | 1833 | 7.8 | 92.3 | 4.1 | -0.31 |
+| cambridge-pet-02 | 737 | 9.3 | 77.4 | 6.7 | 1726 | 7.6 | 89.8 | 5 | -0.36 |
+| cambridge-pet-03 | 762 | 9.9 | 86 | 5.1 | 1726 | 8.3 | 90.9 | 4.4 | -0.78 |
+| cambridge-pet-04 | 770 | 10.7 | 75.9 | 8.9 | 1782 | 8 | 92.2 | 4.2 | 0.04 |
+| cambridge-pet-05 | 877 | 10.8 | 82.6 | 6.2 | 1733 | 8.4 | 92.7 | 3.5 | -0.52 |
+| cambridge-pet-06 | 1155 | 12.7 | 80.9 | 7.9 | 1711 | 8.1 | 91.9 | 3.8 | 0.03 |
+| cambridge-pet-07 | 1173 | 13.2 | 84.6 | 6.3 | 1724 | 8.1 | 89.8 | 5.8 | 0.05 |
+| cambridge-pet-08 | 1077 | 12.2 | 81.1 | 5.5 | 2006 | 8.4 | 91.1 | 5.4 | -0.07 |
+| cambridge-pet-09 | 1117 | 12.1 | 84.8 | 7 | 2002 | 8.3 | 91.7 | 4.9 | -0.18 |
+| cambridge-pet-10 | 1036 | 11.5 | 80.7 | 8 | 1860 | 8.7 | 92.1 | 4.3 | -0.01 |
+| cambridge-pet-11 | 1094 | 11.8 | 84.1 | 6.8 | 1812 | 8.5 | 92 | 4.7 | -0.21 |
+| cambridge-pet-12 | 1077 | 11.1 | 83.6 | 5.8 | 1860 | 8.7 | 90.3 | 4.9 | -0.29 |
 | cambridge-pet-13 | 1049 | 11.4 | 82.7 | 6.2 | 1736 | 8.2 | 93.4 | 4.8 | -0.36 |
-| cambridge-pet-14 | 1007 | 10.6 | 82.4 | 7.1 | 1725 | 7.9 | 93 | 5.5 | -0.32 |
-| cambridge-pet-15 | 1027 | 11.4 | 80.8 | 7.5 | 1939 | 9.6 | 89.5 | 5.3 | 0.1 |
+| cambridge-pet-14 | 1007 | 10.6 | 82.4 | 7.1 | 1725 | 7.9 | 93 | 5.5 | -0.34 |
+| cambridge-pet-15 | 1027 | 11.4 | 80.8 | 7.5 | 1939 | 9.6 | 89.5 | 5.3 | 0.25 |
 | cambridge-pet-16 | 1118 | 12 | 85.9 | 5.1 | 1880 | 8.5 | 93.2 | 4.3 | -0.5 |
-| cambridge-pet-17 | 1145 | 11.8 | 84.2 | 8.3 | 1866 | 9.3 | 90.6 | 5.5 | 0.05 |
-| cambridge-pet-18 | 1186 | 11.6 | 83.1 | 5.5 | 1865 | 9.3 | 90.9 | 4.7 | -0.24 |
-| cambridge-pet-19 | 1113 | 11.8 | 84.1 | 7.2 | 1911 | 9.5 | 92.4 | 5.2 | -0.09 |
-| cambridge-pet-20 | 1114 | 12.2 | 78.6 | 7.2 | 1904 | 9.3 | 87 | 4.3 | 0.18 |
-| cambridge-pet-21 | 1180 | 12.3 | 77.8 | 7.5 | 1789 | 9 | 86.3 | 4.1 | 0.21 |
-| cambridge-pet-22 | 1114 | 12.1 | 83.7 | 4 | 2110 | 9.3 | 90.6 | 3.8 | -0.4 |
-| cambridge-pet-23 | 1099 | 12.2 | 78 | 8.5 | 2002 | 8.8 | 90.3 | 4.6 | 0.19 |
-| cambridge-pet-24 | 1146 | 12.2 | 83.4 | 6 | 2006 | 8.5 | 90.6 | 4.6 | -0.23 |
-| cambridge-pet-25 | 1130 | 11.6 | 81.7 | 6.5 | 1885 | 8.7 | 90.2 | 4.9 | -0.14 |
-| cambridge-pet-26 | 1270 | 11.2 | 82.2 | 5.9 | 1975 | 9.2 | 91.2 | 4.2 | -0.28 |
-| cambridge-pet-27 | 1130 | 10.8 | 88.2 | 4.6 | 1950 | 8.5 | 93 | 4.3 | -0.73 |
-| cambridge-pet-28 | 1124 | 10.9 | 83.3 | 6.3 | 1790 | 8.3 | 91.4 | 4.9 | -0.35 |
-| cambridge-pet-29 | 1119 | 11 | 86.9 | 3.9 | 2080 | 8.9 | 89.5 | 4.2 | -0.6 |
+| cambridge-pet-17 | 1145 | 11.8 | 84.2 | 8.3 | 1866 | 9.3 | 90.6 | 5.5 | 0.18 |
+| cambridge-pet-18 | 1186 | 11.6 | 83.1 | 5.5 | 1865 | 9.3 | 90.9 | 4.7 | -0.17 |
+| cambridge-pet-19 | 1113 | 11.8 | 84.1 | 7.2 | 1911 | 9.5 | 92.4 | 5.2 | 0.02 |
+| cambridge-pet-20 | 1114 | 12.2 | 78.6 | 7.2 | 1904 | 9.3 | 87 | 4.3 | 0.37 |
+| cambridge-pet-21 | 1180 | 12.3 | 77.8 | 7.5 | 1789 | 9 | 86.3 | 4.1 | 0.41 |
+| cambridge-pet-22 | 1114 | 12.1 | 83.7 | 4 | 2110 | 9.3 | 90.6 | 3.8 | -0.34 |
+| cambridge-pet-23 | 1099 | 12.2 | 78 | 8.5 | 2002 | 8.8 | 90.3 | 4.6 | 0.37 |
+| cambridge-pet-24 | 1146 | 12.2 | 83.4 | 6 | 2006 | 8.5 | 90.6 | 4.6 | -0.16 |
+| cambridge-pet-25 | 1130 | 11.6 | 81.7 | 6.5 | 1885 | 8.7 | 90.2 | 4.9 | -0.06 |
+| cambridge-pet-26 | 1270 | 11.2 | 82.2 | 5.9 | 1975 | 9.2 | 91.2 | 4.2 | -0.22 |
+| cambridge-pet-27 | 1130 | 10.8 | 88.2 | 4.6 | 1950 | 8.5 | 93 | 4.3 | -0.83 |
+| cambridge-pet-28 | 1124 | 10.9 | 83.3 | 6.3 | 1790 | 8.3 | 91.4 | 4.9 | -0.36 |
+| cambridge-pet-29 | 1119 | 11 | 86.9 | 3.9 | 2080 | 8.9 | 89.5 | 4.2 | -0.64 |
 | cambridge-pet-30 | 988 | 10.3 | 85.2 | 8.8 | 1919 | 8.5 | 92.1 | 6.1 | -0.16 |
-| cambridge-pet-31 | 1053 | 11.4 | 84.7 | 5.6 | 1868 | 8.3 | 91.8 | 4.1 | -0.48 |
-| cambridge-pet-32 | 981 | 11.3 | 84.4 | 5.7 | 1758 | 7.9 | 93 | 3.9 | -0.56 |
-| cambridge-pet-33 | 916 | 10.5 | 83 | 8.9 | 1795 | 8.1 | 90.8 | 7.1 | 0.01 |
-| cambridge-pet-34 | 917 | 10.8 | 88.2 | 5.2 | 1729 | 8 | 93.9 | 4.8 | -0.71 |
-| cambridge-pet-35 | 929 | 11.1 | 80.6 | 6.4 | 1973 | 8.4 | 93 | 5.2 | -0.24 |
-| cambridge-pet-36 | 913 | 10.9 | 79.2 | 6.3 | 1909 | 8.4 | 92.5 | 4.1 | -0.3 |
-| cambridge-pet-37 | 930 | 10.9 | 81.4 | 6.5 | 1923 | 8.6 | 92.4 | 5.4 | -0.22 |
-| cambridge-pet-38 | 913 | 11.1 | 80.2 | 8.1 | 1854 | 8.5 | 91.8 | 5.5 | -0.02 |
-| cambridge-pet-39 | 919 | 11.3 | 78.3 | 4.5 | 1887 | 8.1 | 90.8 | 4.6 | -0.32 |
-| cambridge-pet-40 | 982 | 10.3 | 85 | 7 | 1732 | 7.5 | 95.6 | 4.9 | -0.6 |
-| cambridge-pet-41 | 879 | 10.9 | 82.7 | 6.9 | 1855 | 8.4 | 93.9 | 4.3 | -0.39 |
-| cambridge-pet-42 | 895 | 10.7 | 84.4 | 4.7 | 1863 | 8 | 88.6 | 3.4 | -0.61 |
-| cambridge-pet-43 | 896 | 10.9 | 82.3 | 6.7 | 2099 | 8.9 | 91.4 | 5.4 | -0.18 |
-| cambridge-pet-44 | 960 | 11.3 | 82.2 | 6 | 1961 | 9.5 | 89.1 | 4 | -0.19 |
-| cambridge-pet-45 | 927 | 11.3 | 85.8 | 6 | 1877 | 9.5 | 92 | 4.3 | -0.36 |
-| cambridge-pet-46 | 947 | 10.9 | 78.9 | 4.7 | 1944 | 9 | 91.2 | 3.5 | -0.37 |
-| cambridge-pet-47 | 966 | 10.3 | 84.9 | 5.5 | 1971 | 8.4 | 92.6 | 3.9 | -0.63 |
-| cambridge-pet-48 | 931 | 11.8 | 82.7 | 7.9 | 1946 | 8.7 | 94.4 | 3.7 | -0.25 |
+| cambridge-pet-31 | 1053 | 11.4 | 84.7 | 5.6 | 1868 | 8.3 | 91.8 | 4.1 | -0.5 |
+| cambridge-pet-32 | 981 | 11.3 | 84.4 | 5.7 | 1758 | 7.9 | 93 | 3.9 | -0.61 |
+| cambridge-pet-33 | 916 | 10.5 | 83 | 8.9 | 1795 | 8.1 | 90.8 | 7.1 | 0.05 |
+| cambridge-pet-34 | 917 | 10.8 | 88.2 | 5.2 | 1729 | 8 | 93.9 | 4.8 | -0.83 |
+| cambridge-pet-35 | 929 | 11.1 | 80.6 | 6.4 | 1973 | 8.4 | 93 | 5.2 | -0.21 |
+| cambridge-pet-36 | 913 | 10.9 | 79.2 | 6.3 | 1909 | 8.4 | 92.5 | 4.1 | -0.28 |
+| cambridge-pet-37 | 930 | 10.9 | 81.4 | 6.5 | 1923 | 8.6 | 92.4 | 5.4 | -0.2 |
+| cambridge-pet-38 | 913 | 11.1 | 80.2 | 8.1 | 1854 | 8.5 | 91.8 | 5.5 | 0.06 |
+| cambridge-pet-39 | 919 | 11.3 | 78.3 | 4.5 | 1887 | 8.1 | 90.8 | 4.6 | -0.3 |
+| cambridge-pet-40 | 982 | 10.3 | 85 | 7 | 1732 | 7.5 | 95.6 | 4.9 | -0.72 |
+| cambridge-pet-41 | 879 | 10.9 | 82.7 | 6.9 | 1855 | 8.4 | 93.9 | 4.3 | -0.4 |
+| cambridge-pet-42 | 895 | 10.7 | 84.4 | 4.7 | 1863 | 8 | 88.6 | 3.4 | -0.69 |
+| cambridge-pet-43 | 896 | 10.9 | 82.3 | 6.7 | 2099 | 8.9 | 91.4 | 5.4 | -0.13 |
+| cambridge-pet-44 | 960 | 11.3 | 82.2 | 6 | 1961 | 9.5 | 89.1 | 4 | -0.1 |
+| cambridge-pet-45 | 927 | 11.3 | 85.8 | 6 | 1877 | 9.5 | 92 | 4.3 | -0.32 |
+| cambridge-pet-46 | 947 | 10.9 | 78.9 | 4.7 | 1944 | 9 | 91.2 | 3.5 | -0.35 |
+| cambridge-pet-47 | 966 | 10.3 | 84.9 | 5.5 | 1971 | 8.4 | 92.6 | 3.9 | -0.72 |
+| cambridge-pet-48 | 931 | 11.8 | 82.7 | 7.9 | 1946 | 8.7 | 94.4 | 3.7 | -0.19 |
 | cambridge-pet-49 | 915 | 10.6 | 80.8 | 7 | 1936 | 8.5 | 92.7 | 3.2 | -0.4 |
-| cambridge-pet-50 | 1016 | 12.7 | 82 | 5 | 1933 | 10.1 | 91.8 | 4.4 | -0.1 |
-| cambridge-pet-51 | 1052 | 12.5 | 85.2 | 4 | 1870 | 9.4 | 92.4 | 3.9 | -0.43 |
-| cambridge-pet-52 | 1053 | 12.1 | 86.8 | 7.5 | 1862 | 9.2 | 92.4 | 4.9 | -0.18 |
-| cambridge-pet-53 | 984 | 11.3 | 82.8 | 4.9 | 1869 | 9.7 | 88.3 | 3.7 | -0.28 |
-| cambridge-pet-54 | 1057 | 13.2 | 80.9 | 8.7 | 1893 | 10.1 | 88.9 | 5.7 | 0.47 |
-| cambridge-pet-55 | 968 | 11.4 | 83.1 | 7.6 | 1767 | 9.2 | 92.3 | 5.7 | -0.05 |
-| cambridge-pet-56 | 979 | 11.4 | 86 | 4.6 | 1827 | 9.4 | 89.2 | 4.3 | -0.4 |
-| cambridge-pet-57 | 1030 | 11.7 | 84.2 | 6.6 | 1975 | 9.1 | 93.3 | 5.2 | -0.22 |
-| cambridge-pet-58 | 918 | 10.9 | 77.4 | 5.8 | 1882 | 9 | 88.6 | 4 | -0.13 |
-| cambridge-pet-59 | 1083 | 13.2 | 84.7 | 5.6 | 1944 | 9.7 | 88.1 | 5.2 | 0.04 |
-| cambridge-pet-60 | 1035 | 11.5 | 89 | 6.2 | 1887 | 9.5 | 92.4 | 5.9 | -0.3 |
-| cambridge-pet-61 | 1063 | 12.2 | 86.1 | 5.9 | 1801 | 9.3 | 92 | 5.5 | -0.21 |
-| cambridge-pet-62 | 1034 | 12.5 | 82.8 | 4.3 | 2150 | 9.4 | 90.2 | 3.9 | -0.27 |
-| cambridge-pet-63 | 1036 | 10.9 | 87.2 | 6.9 | 2089 | 8.7 | 93.2 | 5.1 | -0.42 |
-| cambridge-pet-64 | 1011 | 10.9 | 84.5 | 6.3 | 2024 | 9.8 | 90.2 | 4.3 | -0.25 |
-| cambridge-pet-65 | 985 | 11.7 | 85.7 | 9.6 | 1799 | 9.1 | 91.2 | 6.4 | 0.13 |
-| cambridge-pet-66 | 1052 | 12.4 | 82.2 | 7.8 | 1791 | 8.4 | 88.7 | 5.4 | 0.08 |
-| cambridge-pet-67 | 1029 | 11.6 | 84.9 | 7.6 | 1769 | 9.1 | 93.4 | 5 | -0.19 |
-| cambridge-pet-68 | 965 | 11.4 | 83.8 | 8.6 | 1667 | 8.7 | 90.7 | 4.4 | -0.11 |
-| cambridge-pet-69 | 971 | 11.2 | 78.8 | 6.1 | 2007 | 8.5 | 93.8 | 3.9 | -0.31 |
-| cambridge-pet-70 | 1026 | 11.4 | 87.2 | 7 | 2065 | 8.5 | 93.1 | 4.3 | -0.44 |
-| cambridge-pet-71 | 991 | 11.3 | 83.3 | 5.7 | 2277 | 9.8 | 90.3 | 5.5 | -0.12 |
-| cambridge-pet-72 | 1013 | 11.4 | 85.4 | 6.7 | 1904 | 8.9 | 89.6 | 5.3 | -0.19 |
-| cambridge-pet-73 | 1023 | 10.7 | 88 | 5.2 | 1920 | 9.4 | 93.6 | 4.3 | -0.61 |
+| cambridge-pet-50 | 1016 | 12.7 | 82 | 5 | 1933 | 10.1 | 91.8 | 4.4 | 0.07 |
+| cambridge-pet-51 | 1052 | 12.5 | 85.2 | 4 | 1870 | 9.4 | 92.4 | 3.9 | -0.37 |
+| cambridge-pet-52 | 1053 | 12.1 | 86.8 | 7.5 | 1862 | 9.2 | 92.4 | 4.9 | -0.09 |
+| cambridge-pet-53 | 984 | 11.3 | 82.8 | 4.9 | 1869 | 9.7 | 88.3 | 3.7 | -0.21 |
+| cambridge-pet-54 | 1057 | 13.2 | 80.9 | 8.7 | 1893 | 10.1 | 88.9 | 5.7 | 0.78 |
+| cambridge-pet-55 | 968 | 11.4 | 83.1 | 7.6 | 1767 | 9.2 | 92.3 | 5.7 | 0.04 |
+| cambridge-pet-56 | 979 | 11.4 | 86 | 4.6 | 1827 | 9.4 | 89.2 | 4.3 | -0.38 |
+| cambridge-pet-57 | 1030 | 11.7 | 84.2 | 6.6 | 1975 | 9.1 | 93.3 | 5.2 | -0.15 |
+| cambridge-pet-58 | 918 | 10.9 | 77.4 | 5.8 | 1882 | 9 | 88.6 | 4 | -0.04 |
+| cambridge-pet-59 | 1083 | 13.2 | 84.7 | 5.6 | 1944 | 9.7 | 88.1 | 5.2 | 0.23 |
+| cambridge-pet-60 | 1035 | 11.5 | 89 | 6.2 | 1887 | 9.5 | 92.4 | 5.9 | -0.27 |
+| cambridge-pet-61 | 1063 | 12.2 | 86.1 | 5.9 | 1801 | 9.3 | 92 | 5.5 | -0.12 |
+| cambridge-pet-62 | 1034 | 12.5 | 82.8 | 4.3 | 2150 | 9.4 | 90.2 | 3.9 | -0.17 |
+| cambridge-pet-63 | 1036 | 10.9 | 87.2 | 6.9 | 2089 | 8.7 | 93.2 | 5.1 | -0.44 |
+| cambridge-pet-64 | 1011 | 10.9 | 84.5 | 6.3 | 2024 | 9.8 | 90.2 | 4.3 | -0.19 |
+| cambridge-pet-65 | 985 | 11.7 | 85.7 | 9.6 | 1799 | 9.1 | 91.2 | 6.4 | 0.26 |
+| cambridge-pet-66 | 1052 | 12.4 | 82.2 | 7.8 | 1791 | 8.4 | 88.7 | 5.4 | 0.22 |
+| cambridge-pet-67 | 1029 | 11.6 | 84.9 | 7.6 | 1769 | 9.1 | 93.4 | 5 | -0.12 |
+| cambridge-pet-68 | 965 | 11.4 | 83.8 | 8.6 | 1667 | 8.7 | 90.7 | 4.4 | -0.04 |
+| cambridge-pet-69 | 971 | 11.2 | 78.8 | 6.1 | 2007 | 8.5 | 93.8 | 3.9 | -0.28 |
+| cambridge-pet-70 | 1026 | 11.4 | 87.2 | 7 | 2065 | 8.5 | 93.1 | 4.3 | -0.46 |
+| cambridge-pet-71 | 991 | 11.3 | 83.3 | 5.7 | 2277 | 9.8 | 90.3 | 5.5 | -0.03 |
+| cambridge-pet-72 | 1013 | 11.4 | 85.4 | 6.7 | 1904 | 8.9 | 89.6 | 5.3 | -0.14 |
+| cambridge-pet-73 | 1023 | 10.7 | 88 | 5.2 | 1920 | 9.4 | 93.6 | 4.3 | -0.66 |
 | cambridge-pet-74 | 984 | 11.1 | 84.3 | 5.6 | 1925 | 8.9 | 91.5 | 4.1 | -0.43 |
-| cambridge-pet-75 | 950 | 10.2 | 86 | 6.5 | 1820 | 8.5 | 95.1 | 4.7 | -0.58 |
-| cambridge-pet-76 | 954 | 10.6 | 89 | 5.2 | 2016 | 8.7 | 93.3 | 4.7 | -0.68 |
-| cambridge-pet-77 | 894 | 10.5 | 85.9 | 8 | 1974 | 8.6 | 92.6 | 5.9 | -0.25 |
-| cambridge-pet-78 | 922 | 10.5 | 82.7 | 8.3 | 2060 | 8.7 | 93 | 5.2 | -0.18 |
-| cambridge-pet-79 | 865 | 10.2 | 78.7 | 6.4 | 1943 | 8.3 | 93 | 4.3 | -0.35 |
-| cambridge-pet-80 | 866 | 11 | 77.3 | 7 | 1898 | 9.1 | 89.8 | 5.1 | 0.06 |
-| cambridge-pet-81 | 947 | 10.6 | 86.8 | 6.5 | 1873 | 9 | 93.9 | 3.8 | -0.56 |
+| cambridge-pet-75 | 950 | 10.2 | 86 | 6.5 | 1820 | 8.5 | 95.1 | 4.7 | -0.67 |
+| cambridge-pet-76 | 954 | 10.6 | 89 | 5.2 | 2016 | 8.7 | 93.3 | 4.7 | -0.77 |
+| cambridge-pet-77 | 894 | 10.5 | 85.9 | 8 | 1974 | 8.6 | 92.6 | 5.9 | -0.26 |
+| cambridge-pet-78 | 922 | 10.5 | 82.7 | 8.3 | 2060 | 8.7 | 93 | 5.2 | -0.16 |
+| cambridge-pet-79 | 865 | 10.2 | 78.7 | 6.4 | 1943 | 8.3 | 93 | 4.3 | -0.37 |
+| cambridge-pet-80 | 866 | 11 | 77.3 | 7 | 1898 | 9.1 | 89.8 | 5.1 | 0.18 |
+| cambridge-pet-81 | 947 | 10.6 | 86.8 | 6.5 | 1873 | 9 | 93.9 | 3.8 | -0.61 |
 | cambridge-pet-82 | 844 | 9.9 | 82.2 | 7.7 | 1865 | 8.7 | 90.1 | 4.9 | -0.22 |
-| cambridge-pet-83 | 933 | 11 | 82.8 | 5.4 | 1730 | 8.4 | 92.6 | 4 | -0.49 |
-| cambridge-pet-84 | 859 | 10 | 84.2 | 8.2 | 1993 | 8 | 92.2 | 4.9 | -0.36 |
-| cambridge-pet-85 | 913 | 10.3 | 85.1 | 5.3 | 1894 | 8.8 | 91.3 | 4.5 | -0.53 |
+| cambridge-pet-83 | 933 | 11 | 82.8 | 5.4 | 1730 | 8.4 | 92.6 | 4 | -0.52 |
+| cambridge-pet-84 | 859 | 10 | 84.2 | 8.2 | 1993 | 8 | 92.2 | 4.9 | -0.42 |
+| cambridge-pet-85 | 913 | 10.3 | 85.1 | 5.3 | 1894 | 8.8 | 91.3 | 4.5 | -0.58 |
 | cambridge-pet-86 | 863 | 10.3 | 85 | 7.3 | 1811 | 9.2 | 90.6 | 4.4 | -0.31 |
-| cambridge-pet-87 | 867 | 11 | 80.3 | 7.4 | 1776 | 9 | 93.2 | 4.5 | -0.16 |
-| cambridge-pet-88 | 877 | 10.7 | 85.4 | 5.8 | 1781 | 9.4 | 91.9 | 5.1 | -0.36 |
-| cambridge-pet-89 | 840 | 10.1 | 88.1 | 5.3 | 1672 | 8.3 | 92.4 | 3.5 | -0.81 |
-| cambridge-pet-90 | 852 | 10 | 86.5 | 8.7 | 1882 | 7.6 | 93.3 | 5.6 | -0.41 |
-| cambridge-pet-91 | 906 | 10.9 | 86.2 | 5.2 | 1947 | 8.6 | 93.6 | 3.9 | -0.64 |
-| cambridge-pet-92 | 853 | 10.8 | 83.4 | 8.6 | 2008 | 8.7 | 95.7 | 5.2 | -0.22 |
-| cambridge-pet-93 | 931 | 11 | 88.1 | 8 | 1913 | 8.9 | 93 | 5.6 | -0.28 |
-| cambridge-pet-94 | 884 | 10.8 | 81.8 | 5.8 | 1889 | 9.7 | 91.9 | 3.2 | -0.36 |
-| cambridge-pet-95 | 875 | 10.4 | 87.9 | 5.8 | 1835 | 8.9 | 92.7 | 4.7 | -0.58 |
-| cambridge-pet-96 | 867 | 10 | 91.4 | 6.6 | 1768 | 8.8 | 95.3 | 5.5 | -0.68 |
-| cambridge-pet-97 | 900 | 11 | 83.6 | 5.8 | 1934 | 7.8 | 95 | 3.9 | -0.62 |
-| cambridge-pet-98 | 880 | 10.4 | 86.5 | 7.4 | 1934 | 8.2 | 94.1 | 5.5 | -0.44 |
-| cambridge-pet-99 | 886 | 10.2 | 83.1 | 5.8 | 1988 | 8 | 92.2 | 5 | -0.49 |
-| cambridge-pet-100 | 928 | 11.2 | 82.2 | 5.2 | 1896 | 8.3 | 92 | 3.8 | -0.48 |
+| cambridge-pet-87 | 867 | 11 | 80.3 | 7.4 | 1776 | 9 | 93.2 | 4.5 | -0.09 |
+| cambridge-pet-88 | 877 | 10.7 | 85.4 | 5.8 | 1781 | 9.4 | 91.9 | 5.1 | -0.35 |
+| cambridge-pet-89 | 840 | 10.1 | 88.1 | 5.3 | 1672 | 8.3 | 92.4 | 3.5 | -0.95 |
+| cambridge-pet-90 | 852 | 10 | 86.5 | 8.7 | 1882 | 7.6 | 93.3 | 5.6 | -0.5 |
+| cambridge-pet-91 | 906 | 10.9 | 86.2 | 5.2 | 1947 | 8.6 | 93.6 | 3.9 | -0.71 |
+| cambridge-pet-92 | 853 | 10.8 | 83.4 | 8.6 | 2008 | 8.7 | 95.7 | 5.2 | -0.2 |
+| cambridge-pet-93 | 931 | 11 | 88.1 | 8 | 1913 | 8.9 | 93 | 5.6 | -0.27 |
+| cambridge-pet-94 | 884 | 10.8 | 81.8 | 5.8 | 1889 | 9.7 | 91.9 | 3.2 | -0.32 |
+| cambridge-pet-95 | 875 | 10.4 | 87.9 | 5.8 | 1835 | 8.9 | 92.7 | 4.7 | -0.65 |
+| cambridge-pet-96 | 867 | 10 | 91.4 | 6.6 | 1768 | 8.8 | 95.3 | 5.5 | -0.8 |
+| cambridge-pet-97 | 900 | 11 | 83.6 | 5.8 | 1934 | 7.8 | 95 | 3.9 | -0.7 |
+| cambridge-pet-98 | 880 | 10.4 | 86.5 | 7.4 | 1934 | 8.2 | 94.1 | 5.5 | -0.51 |
+| cambridge-pet-99 | 886 | 10.2 | 83.1 | 5.8 | 1988 | 8 | 92.2 | 5 | -0.57 |
+| cambridge-pet-100 | 928 | 11.2 | 82.2 | 5.2 | 1896 | 8.3 | 92 | 3.8 | -0.5 |

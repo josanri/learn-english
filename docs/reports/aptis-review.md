@@ -14,7 +14,7 @@ December 2026. Compares `aptis-b1-01` to `aptis-b1-15` with the real Aptis Gener
 
 ## Difficulty of exams 01-10
 
-The real test rises from A1 (Reading 1, Listening 1) to B2 (Reading 4, Listening 4). Exams 01-10 are harder than that ramp, and harder than every Cambridge B1 paper in the app:
+The real test rises from A1 (Reading 1, Listening 1) to B2 (Reading 4, Listening 4). Before the December 2026 revision, exams 01-10 were harder than that ramp, and harder than every Cambridge B1 paper in the app:
 
 - Difficulty score 2.2 to 3.7: the ten hardest papers of all 115. Cambridge B1 papers are around 0.
 - Reading: 15.6-17.1 words per sentence and 10-17.5% of words outside the B1 list (exam 09: 17.5%). Listening: 13-15 words per sentence, 9-15% off-list.
@@ -26,14 +26,24 @@ The real test rises from A1 (Reading 1, Listening 1) to B2 (Reading 4, Listening
 - Listening Part 1: in 116 of the 124 clips that could be measured, the key is the last of the three options heard. "Choose the last thing said" scores about 90% without understanding the clip.
 - Listening Part 3: eight of the ten exams use the same key order: Both, Man, Woman, Both.
 
+## Revision of exams 01-10 (December 2026)
+
+- Reading Part 1: a new everyday letter in each exam that tests meaning in context (adjectives, verbs, nouns, a few collocations), with keys in varied positions. The fixed relative-clause and phrasal-verb gaps are gone.
+- Listening Part 1: about seven clips per exam rewritten so the key is said first or in the middle. All three options are still heard, and the explanations were updated. The crude audit now finds the key last in 3-8 of 13 clips, as in exams 11-15.
+- Listening Part 3: each exam has its own key order now (01 WMWB, 02 MMWB, 03 BMWM, 04 MMBB, 05 BMWW, 06 BMBW, 07 BMBW, 08 BWWB, 09 WMBB, 10 BMBB). The turns were edited so each opinion is clear in the script.
+- Every sentence over about 23 words in Reading 2-4 and Listening 2-4 was split, and the rarest words were replaced (for example kiln, emissions, invoices, chaperone, dynamo, acid-free).
+- Result: difficulty score 1.8 to 3.3 (was 2.2 to 3.7). Reading 14-15.4 words per sentence (was 15.6-17.1), Listening 11.2-12.2 (was 13-15). Off-list words: Reading 9.7-15%, Listening 8-13.6%.
+- What is still harder than exams 11-15: the topic words of the hobby themes (exam 09, furniture restoration, is the hardest at 3.3). Lowering that further would mean changing the themes.
+- The listening scripts changed, so the generated audio in `public/audio/` for exams 01-10 is stale. The app falls back to browser speech until `npm run tts` is run again on a machine with a GPU.
+
 ## Exams 11-15
 
-Written to fix the points above inside the current schema: everyday themes (study, shopping, health, environment, games), reading at 12-14 words per sentence, 4-6% off-list words, Reading Part 4 at about 590-620 words, Listening Part 1 keys in the first, middle or last position, Listening Part 3 key orders that differ from exam to exam, and Reading Part 1 testing meaning in context. Difficulty scores 0.1 to 0.8. Speaking photos are reused, with their credits, from Cambridge papers in this project (Wikimedia Commons was rate-limiting downloads).
+Written to fix the points above inside the current schema: everyday themes (study, shopping, health, environment, games), reading at 12-14 words per sentence, 4-6% off-list words, Reading Part 4 at about 590-620 words, Listening Part 1 keys in the first, middle or last position, Listening Part 3 key orders that differ from exam to exam, and Reading Part 1 testing meaning in context. Difficulty scores 0.2 to 1.2. Speaking photos are reused, with their credits, from Cambridge papers in this project (Wikimedia Commons was rate-limiting downloads).
 
 ## Still to do
 
-1. Exams 01-10, Listening Part 1: move the key earlier in about half of the clips. This changes the scripts, so their generated audio becomes stale (`npm run tts` again).
-2. Exams 01-10: simplify specialist vocabulary in Reading 3-4 and Listening 2-4, and vary Reading Part 1.
+1. Regenerate the audio of exams 01-10 (`npm run tts`, needs a GPU).
+2. Optionally, replace the most specialist themes of exams 01-10 (09 furniture restoration, 02 urban gardening, 06 vinyl records) with everyday ones.
 3. Reading Part 2: support two ordering texts (schema, renderer, scoring) to reach 29 items.
 4. Speaking Part 4: optional photo on `monologue-topic`.
 5. Core grammar and vocabulary component.
