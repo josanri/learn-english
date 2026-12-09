@@ -104,6 +104,8 @@ Computer-recorded with strict timers and no human interlocutor.
 - **Topics:** Free time, clubs, travel, food, work, study, technology, environment, shopping, health, home, transport, culture, community events.
 - **Lexical focus:** Synonyms, clear non-circular definitions, high-frequency collocations (_make/do/take/keep/heavy/strong_), B1-B2 phrasal verbs (_give up, look forward to, turn down, carry on, put off, run out of_), and informal vs. formal register pairs for Writing Part 4.
 - Keep Part 4 (B2 stretch) readable for strong B1 candidates; avoid rare C1/C2 vocabulary.
+- Choose everyday themes (study, work, shopping, health, home, leisure). Hobby themes with specialist words (pottery, upcycling, archives) push the reading and listening vocabulary far above B1. Aim for 15 words or fewer per sentence and run `npm run exams:difficulty`: a new exam should not be an outlier.
+- Reading Part 1 tests meaning in everyday sentences (the real part is A1). Do not test the same grammar points in the same gaps in every exam.
 
 ### Distractor rules by part
 
@@ -111,9 +113,9 @@ Computer-recorded with strict timers and no human interlocutor.
 - **Reading Part 2:** Every sentence links to its neighbours via pronouns (_it, they, this_), time markers (_after that, later_), or cause/effect so only **one** sequence is valid.
 - **Reading Part 3:** Paraphrase every statement. Make at least two people mention the same sub-topic with different opinions so word-spotting fails.
 - **Reading Part 4:** Headings summarise the **main idea** of the paragraph, not one minor detail. The extra heading echoes a topic word from one paragraph as a trap.
-- **Listening Part 1:** Mention all 3 options in the script (3 times, prices, places, or items) and reject 2 via self-correction, changed plans, or negation.
+- **Listening Part 1:** Mention all 3 options in the script (3 times, prices, places, or items) and reject 2 via self-correction, changed plans, or negation. Vary where the key is heard: in at least half of the 13 clips the key is NOT the last option mentioned (state the answer first, then reject the others), otherwise "choose the last thing said" works without listening.
 - **Listening Part 2:** Make the 2 extra options echo minor ideas mentioned by one of the speakers.
-- **Listening Part 3:** Include clear agreement phrases for `Both` and explicit polite disagreement for `The man` or `The woman`.
+- **Listening Part 3:** Include clear agreement phrases for `Both` and explicit polite disagreement for `The man` or `The woman`. Do not reuse the same key pattern (for example Both, Man, Woman, Both) in every exam.
 - **Listening Part 4:** Test speaker attitude, purpose, or implicit opinion; paraphrase the key option instead of repeating its exact words.
 
 ---

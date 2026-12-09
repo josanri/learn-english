@@ -42,14 +42,29 @@ and the official ISE I page https://trinitycollege.com/qualifications/english-la
 
 ## Aptis General B1 (`aptis-b1`)
 
-Sources: British Council Aptis General test format overview https://www.britishcouncil.org/sites/default/files/aptis_general_test_format_overview_2023_0.pdf
-and https://aptistrainer.com/english/test_structure/ (listening 25 items, four options).
+Sources (checked December 2026; the format has not changed since the April 2020 revision, only the certificate and the C1 grading in 2024):
 
-- Reading (35 min): 4 parts (sentence comprehension, text cohesion, opinion matching, long text).
-- Listening (about 40 min): 4 parts; warning outside 17-28 items.
-- Writing (50 min): 4 parts (word-level answers, short text, three responses, formal and informal email).
-- Speaking (about 12 min): 4 parts (personal questions, photo description, opinion, experience).
-- The grammar and vocabulary core is not modelled. Item counts per reading part were not confirmed in a public source; only the number of parts is checked.
+- British Council, Aptis General test format overview: https://www.britishcouncil.org/sites/default/files/aptis_general_test_format_overview_2023_0.pdf
+- British Council, Aptis ESOL General guide for teachers: https://www.britishcouncil.org/sites/default/files/aptis_esol_general_guide_for_teachers_2023.pdf
+- British Council, Aptis ESOL General candidate guide: https://www.britishcouncil.vn/sites/default/files/aptis_esol_general_candidate_guide_2023_a4_0.pdf
+- British Council, reading and grammar/vocabulary pages: https://www.britishcouncil.org/exam/aptis/practice-material/reading-test and https://www.britishcouncil.org/exam/aptis/practice-materials/grammar-vocabulary
+- British Council, scoring: https://www.britishcouncil.org/sites/default/files/aptis_scoring_system_v2.1.pdf
+- Teacher sites on the 2020 revision: https://fyneformacion.com/la-nueva-estructura-del-examen-aptis-general/ and https://aulaingles.es/cambios-en-aptis-examen-2020/; part guides: https://www.aptisweb.com/161-aptis-listening-test-part-1-sample-questions-and-tips
+
+Real paper:
+
+- Core grammar and vocabulary (25 min): 25 grammar items with 3 options + 25 vocabulary items (word matching, definitions, sentence completion, collocations). No CEFR level; it decides borderline skill levels.
+- Reading (35 min, 29 items): 1 sentence comprehension, 5 gaps with 3 options (A1); 2 text cohesion, two texts, order 5 sentences after a fixed first one (A2, 10 items); 3 opinion matching, 4 people and 7 statements (B1); 4 long text of about 750 words, match 7 headings out of 8 (B2).
+- Listening (about 40 min, 17 tasks, 25 items, each recording twice): 1 information recognition, 13 short clips with 3 options (A1-A2); 2 information matching, 4 speakers to 6 options (B1); 3 opinion matching, man / woman / both, 4 statements (B1-B2); 4 monologue comprehension, 2 monologues x 2 questions (B2).
+- Writing (50 min): 1 five answers of 1-5 words; 2 a form, 20-30 words; 3 three social-network replies, 30-40 words each; 4 informal email 40-50 words + formal email 120-150 words. One club or community scenario.
+- Speaking (about 12 min, computer based): 1 three personal questions, 30 s each; 2 one photo + 3 questions, 45 s each; 3 two photos (compare) + 3 questions, 45 s each; 4 one photo + 3 questions on an abstract topic, 1 min preparation and 2 min talk.
+
+What the app models and what it does not:
+
+- Checked by the validator: 4 parts per skill, 17-28 listening items.
+- Reading Part 2 has one text (5 items) instead of two (10); Reading has 24 items instead of 29.
+- Speaking Part 4 has no photo. The core grammar and vocabulary component is not modelled.
+- Practice papers write every part at B1 (the real test rises from A1 to B2). Keep the topics everyday and the vocabulary close to the B1 list; see `docs/reports/aptis-review.md`.
 
 ## LanguageCert International ESOL B1 "Achiever" (`languagecert-b1`)
 
