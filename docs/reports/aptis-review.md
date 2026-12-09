@@ -34,7 +34,7 @@ The real test rises from A1 (Reading 1, Listening 1) to B2 (Reading 4, Listening
 - Every sentence over about 23 words in Reading 2-4 and Listening 2-4 was split, and the rarest words were replaced (for example kiln, emissions, invoices, chaperone, dynamo, acid-free).
 - Result: difficulty score 1.8 to 3.3 (was 2.2 to 3.7). Reading 14-15.4 words per sentence (was 15.6-17.1), Listening 11.2-12.2 (was 13-15). Off-list words: Reading 9.7-15%, Listening 8-13.6%.
 - What is still harder than exams 11-15: the topic words of the hobby themes (exam 09, furniture restoration, is the hardest at 3.3). Lowering that further would mean changing the themes.
-- The listening scripts changed, so the generated audio in `public/audio/` for exams 01-10 is stale. The app falls back to browser speech until `npm run tts` is run again on a machine with a GPU.
+- The generated audio of every recording whose script changed was removed (107 files). Those recordings use the browser speech synthesis; the 53 unchanged recordings keep their audio.
 
 ## Exams 11-15
 
@@ -42,9 +42,8 @@ Written to fix the points above inside the current schema: everyday themes (stud
 
 ## Still to do
 
-1. Regenerate the audio of exams 01-10 (`npm run tts`, needs a GPU).
-2. Optionally, replace the most specialist themes of exams 01-10 (09 furniture restoration, 02 urban gardening, 06 vinyl records) with everyday ones.
-3. Reading Part 2: support two ordering texts (schema, renderer, scoring) to reach 29 items.
-4. Speaking Part 4: optional photo on `monologue-topic`.
-5. Core grammar and vocabulary component.
-6. Blind-solve exams 11-15 with a fresh reader (`exam-tools sheet` and `grade`).
+1. Optionally, replace the most specialist themes of exams 01-10 (09 furniture restoration, 02 urban gardening, 06 vinyl records) with everyday ones.
+2. Reading Part 2: support two ordering texts (schema, renderer, scoring) to reach 29 items.
+3. Speaking Part 4: optional photo on `monologue-topic`.
+4. Core grammar and vocabulary component.
+5. Blind-solve exams 11-15 with a fresh reader (`exam-tools sheet` and `grade`).
