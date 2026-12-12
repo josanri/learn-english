@@ -18,6 +18,7 @@ import {
   checkKeyDistribution,
   checkListening,
   checkMatching,
+  ORDERED_KEYS_APPROVED,
   checkOptionLength,
 } from './quality-rules.mjs';
 
@@ -127,6 +128,29 @@ test('explanations are required', () => {
     errors.sort(),
     ['r1-1 has no explanation', 'r6-1 explanation is too short to help a learner'].sort(),
   );
+});
+
+test('matching rejects first four keys in order', () => {
+  const part = {
+    id: 'reading-3',
+    type: 'matching',
+    texts: [{ id: 'A' }, { id: 'B' }, { id: 'C' }, { id: 'D' }],
+    questions: [0, 1, 2, 3, 0, 2, 1].map((answer, i) => ({
+      id: `r3-${i + 1}`,
+      options: ['A', 'B', 'C', 'D'],
+      answer,
+    })),
+  };
+  const exam = { sections: [{ parts: [part] }] };
+  assert.equal(checkMatching(exam).errors.length, 1);
+  part.questions.forEach((q, i) => (q.answer = [1, 3, 3, 0, 2, 0, 1][i]));
+  assert.deepEqual(checkMatching(exam).errors, []);
+  part.questions.forEach((q, i) => (q.answer = [2, 3, 0, 1, 3, 1, 0][i]));
+  assert.equal(checkMatching(exam).errors.length, 1);
+  exam.id = 'x';
+  ORDERED_KEYS_APPROVED.push('x/reading-3');
+  assert.deepEqual(checkMatching(exam).errors, []);
+  ORDERED_KEYS_APPROVED.pop();
 });
 
 test('key distribution warns above 45% and on long streaks', () => {

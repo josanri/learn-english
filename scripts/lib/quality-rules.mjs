@@ -274,6 +274,12 @@ export function checkListening(exam) {
   return { errors, warnings };
 }
 
+/**
+ * Matching parts whose first four keys run in order by chance and were checked by a reviewer.
+ * Format: '<exam id>/<part id>'. Add an entry only after a real shuffle gave this order.
+ */
+export const ORDERED_KEYS_APPROVED = [];
+
 export function checkMatching(exam) {
   const errors = [];
   for (const section of exam.sections)
@@ -287,6 +293,20 @@ export function checkMatching(exam) {
           if (q.options.length !== part.texts.length)
             errors.push(`${q.id}: matching options must list every text`);
         void labels;
+        // The first four keys must not run in order (A B C D, or B C D A): a learner could guess them.
+        const keys = part.questions.map((q) => q.answer);
+        const size = part.texts.length;
+        if (
+          !ORDERED_KEYS_APPROVED.includes(`${exam.id}/${part.id}`) &&
+          keys.length >= 4 &&
+          [1, 2, 3].every((i) => keys[i] === (keys[0] + i) % size)
+        )
+          errors.push(
+            `${part.id}: the first four keys run in order (${keys
+              .slice(0, 4)
+              .map((k) => LETTERS[k])
+              .join(' ')}); shuffle the statements`,
+          );
       }
   return { errors, warnings: [] };
 }
