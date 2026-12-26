@@ -131,6 +131,7 @@ export function examTexts(exam) {
           part.passage,
           ...(part.notices ?? []),
           ...(part.texts ?? []).map((t) => t.text),
+          ...(part.paragraphs ?? []).map((t) => t.text),
           ...(part.people ?? []).map((t) => t.text),
           ...(part.sentences ?? []),
         );

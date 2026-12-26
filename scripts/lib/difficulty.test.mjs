@@ -58,12 +58,18 @@ test('measureTexts counts words, sentences and words outside the list', () => {
 test('examTexts collects reading texts and listening turns', () => {
   const exam = {
     sections: [
-      { skill: 'reading', parts: [{ passage: 'P', notices: ['N'], texts: [{ text: 'T' }] }] },
+      {
+        skill: 'reading',
+        parts: [
+          { passage: 'P', notices: ['N'], texts: [{ text: 'T' }] },
+          { paragraphs: [{ text: 'H1' }, { text: 'H2' }] },
+        ],
+      },
       { skill: 'listening', parts: [{ recording: { turns: [{ text: 'L' }] } }] },
       { skill: 'writing', parts: [{ passage: 'W' }] },
     ],
   };
-  assert.deepEqual(examTexts(exam), { reading: ['P', 'N', 'T'], listening: ['L'] });
+  assert.deepEqual(examTexts(exam), { reading: ['P', 'N', 'T', 'H1', 'H2'], listening: ['L'] });
 });
 
 test('outliers reports values far from the mean', () => {
