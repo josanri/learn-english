@@ -2,6 +2,8 @@
 
 December 2026. Compares `aptis-b1-01` to `aptis-b1-15` with the real Aptis General paper (sources in [exam-formats.md](../exam-formats.md)). Measured with `npm run exams:difficulty` and a script over the exam JSON.
 
+The historical difficulty figures below used an earlier version of the metric, which omitted the paragraphs in heading-matching tasks. For current scores, see [exam-difficulty.md](exam-difficulty.md), regenerated with those paragraphs included.
+
 ## Structure
 
 | Skill     | Real test                                                         | Practice papers                    | Verdict          |
@@ -47,3 +49,12 @@ Written to fix the points above inside the current schema: everyday themes (stud
 3. Speaking Part 4: optional photo on `monologue-topic`.
 4. Core grammar and vocabulary component.
 5. Blind-solve exams 11-15 with a fresh reader (`exam-tools sheet` and `grade`).
+
+## Exams 16-20 (December 2026 follow-up)
+
+- Use the existing themes as the display titles; the exam IDs and all item IDs and answer indices are unchanged.
+- Reading Part 4 now has 702-772 words across the seven paragraphs. Its extra heading is related to a minor detail rather than an unrelated topic. Long sentences and less familiar vocabulary were simplified where appropriate.
+- Revised several Reading Part 1 distractors and explanations, and clarified a Reading Part 3 statement. Added an instruction to put each short registration answer on its own numbered line.
+- All listening recordings and their scripts are unchanged, so generated audio remains valid. Listening Part 1 was checked against the scripts; a fresh complete blind solve and audio playback review remain outstanding.
+- Fixed the difficulty calculator to include `part.paragraphs` and regenerated the report for all 120 exams. The new scores are not directly comparable with the historical scores above.
+- The remaining format differences (two independent ordering texts, separate writing inputs, photo in Speaking Part 4 and Core) require engine/schema work shared across the Aptis catalogue. They are not represented as complete in these five papers.
